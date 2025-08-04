@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carriers</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseRegressive" aria-expanded="true" aria-controls="collapseRegressive">
+                    Regressive Insurance
+                </button>
+            </h2>
+            <div id="collapseRegressive" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form>
+                        <div class="row my-4">
+                            <div class="col-md-3 mb-4">
+                                <label class="form-label" for="salvage">Does any vehicle have a salvage title?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="salvage"
+                                        id="salvageYes" value="Yes">
+                                    <label class="form-check-label" for="salvageYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="salvage"
+                                        id="salvageNo" value="No">
+                                    <label class="form-check-label" for="salvageNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label class="form-label" for="salvage">If Yes, Explain</label>
+                                <input type="text" class="form-control" id="explain">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label class="form-label d-block " for="salvage">Are any vehicles driven for a fee such as LYFT,
+                                    UBER, Taxi or Shuttle services?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="fee"
+                                        id="feeYes" value="Yes">
+                                    <label class="form-check-label" for="feeYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="fee" id="feeNo"
+                                        value="No">
+                                    <label class="form-check-label" for="feeNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6 ">
+                                <label class="form-label" for="salvage">If Yes, Explain</label>
+                                <input type="text" class="form-control" id="explain">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseBirdclaw" aria-expanded="false" aria-controls="collapseBirdclaw">
+                    Birdclaw Insurance
+                </button>
+            </h2>
+            <div id="collapseBirdclaw" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form>
+                        <div class="row my-4">
+                            <div class="col-md-6 mb-4">
+                                <label class="form-label d-block" for="household">Are there any vehicles in the household that
+                                    will not be insured on this policy?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="household"
+                                        id="householdYes" value="Yes">
+                                    <label class="form-check-label" for="householdYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="household"
+                                        id="householdNo" value="No">
+                                    <label class="form-check-label" for="householdNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label class="form-label" for="salvage">If Yes, Model/Reason</label>
+                                <input type="text" class="form-control" id="Reason">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-5">
+                                <label class="form-label d-block" for="existing">Is there any existing damage to any vehicle?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="existing"
+                                        id="existingYes" value="Yes">
+                                    <label class="form-check-label" for="existingYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="existing"
+                                        id="existingNo" value="No">
+                                    <label class="form-check-label" for="existingNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-7 ">
+                                <label class="form-label" for="salvage">If Yes, Damage Description</label>
+                                <input type="text" class="form-control" id="damage-description">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseSafety" aria-expanded="false" aria-controls="collapseSafety">
+                    Safety Company
+                </button>
+            </h2>
+            <div id="collapseSafety" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form>
+                        <div class="row">
+                            <div class="col-md-5">
+                                <label class="form-label d-block" for="custom">Do any vehicles have custom parts or
+                                    equipment?</label>
+                                <div class="form-check  form-check-inline">
+                                    <input class="form-check-input" type="radio" name="custom"
+                                        id="customYes" value="Yes">
+                                    <label class="form-check-label" for="customYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check  form-check-inline">
+                                    <input class="form-check-input" type="radio" name="custom"
+                                        id="customNo" value="No">
+                                    <label class="form-check-label" for="customNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-5 ">
+                                <label class="form-label" for="salvage">If Yes, Type/Value</label>
+                                <input type="text" class="form-control" id="type/value">
+                            </div>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseJourneyer" aria-expanded="false" aria-controls="collapseJourneyer">
+         Journeyers
+                </button>
+            </h2>
+            <div id="collapseJourneyer" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                       <form>
+                        <div class="row">
+                            <div class="col-md-5">
+                                <label class="form-label d-block" for="custom">Do any vehicles have custom parts or
+                                    equipment?</label>
+                                <div class="form-check  form-check-inline">
+                                    <input class="form-check-input" type="radio" name="custom"
+                                        id="customYes" value="Yes">
+                                    <label class="form-check-label" for="customYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check  form-check-inline">
+                                    <input class="form-check-input" type="radio" name="custom"
+                                        id="customNo" value="No">
+                                    <label class="form-check-label" for="customNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-5 ">
+                                <label class="form-label" for="salvage">If Yes, Type/Value</label>
+                                <input type="text" class="form-control" id="type/value">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

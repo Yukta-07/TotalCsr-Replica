@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwelling Info</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseDwelling" aria-expanded="true" aria-controls="collapseDwelling">
+                    Dwelling Construction
+                </button>
+            </h2>
+            <div id="collapseDwelling" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formAddress" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <div class="row">
+                                    <div class="col-md-4 mb-4">
+                                        <label for="dwelling-type" class="form-label">Dwelling Type</label>
+                                        <input type="text" class="form-control" name="dwelling-type" id="dwelling-type"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your Dwelling Type</div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="year-built" class="form-label">Year Built</label>
+                                        <input type="text" class="form-control" name="year-built" id="year-built"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your Year Built</div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="area" class="form-label">Area (Sq.Ft.)</label>
+                                        <input type="text" class="form-control" name="area" id="area" required>
+                                        <div class="invalid-feedback">Please enter your Area (Sq.Ft.)</div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="row">
+                                    <div class="col-md-4 mb-4">
+                                        <label for="#stories" class="form-label"># of Stories</label>
+                                        <input type="text" class="form-control" name="#stories" id="#stories" required>
+                                        <div class="invalid-feedback">Please enter your # of Stories</div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="#families" class="form-label"># of Families</label>
+                                        <input type="text" class="form-control" name="#families" id="#families"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your # of Families</div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="#kitchens" class="form-label"># of Kitchens</label>
+                                        <input type="text" class="form-control" name="#kitchens" id="#kitchens"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your # of Kitchens</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="row">
+                                    <div class="col-md-4 mb-4">
+                                        <label for="#full-baths" class="form-label"># of Full Baths</label>
+                                        <input type="text" class="form-control" name="#full-baths" id="#full-baths"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your # of Full Baths</div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="#baths" class="form-label"># of 3/4 Baths</label>
+                                        <input type="text" class="form-control" name="#baths" id="#baths" required>
+                                        <div class="invalid-feedback">Please enter your # of 3/4 Baths</div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="#half-baths" class="form-label"># of 1/2 Baths</label>
+                                        <input type="text" class="form-control" name="#half-baths" id="#half-baths"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your # of 1/2 Baths</div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="construction-type" class="form-label">Construction Type</label>
+                                <input type="text" class="form-control" name="construction-type" id="construction-type"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Construction Type</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="roof-material" class="form-label">Roof Material</label>
+                                <input type="text" class="form-control" name="roof-material" id="roof-material"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Roof Material</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="heating" class="form-label">Heating</label>
+                                <input type="text" class="form-control" name="heating" id="heating" required>
+                                <div class="invalid-feedback">Please enter your Heating</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="electrical" class="form-label">Electrical</label>
+                                <input type="text" class="form-control" name="electrical" id="electrical" required>
+                                <div class="invalid-feedback">Please enter your Electrical</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="foundation-type" class="form-label">Foundation Type</label>
+                                <input type="text" class="form-control" name="foundation-type" id="foundation-type"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Foundation Type</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="exterior-walls" class="form-label">Exterior Walls</label>
+                                <input type="text" class="form-control" name="exterior-walls" id="exterior-walls"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Exterior Walls</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseHazards" aria-expanded="false" aria-controls="collapseHazards">
+                    Hazards
+                </button>
+            </h2>
+            <div id="collapseHazards" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formHazards" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="protection-class" class="form-label">Protection Class</label>
+                                <input type="text" class="form-control" name="protection-class" id="protection-class"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Protection Class</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="hydrant" class="form-label">Feet to Hydrant</label>
+                                <input type="text" class="form-control" name="hydrant" id="hydrant" required>
+                                <div class="invalid-feedback">Please enter Feet to Hydrant</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="miles" class="form-label">Miles to Fire Station</label>
+                                <input type="text" class="form-control" name="miles" id="miles" required>
+                                <div class="invalid-feedback">Please enter Miles to Fire Station</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="wildfire-score" class="form-label">Wildfire Score</label>
+                                <input type="text" class="form-control" name="wildfire-score" id="wildfire-score" within
+                                    required>
+                                <div class="invalid-feedback">Please enter your Wildfire Score</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="wildfire-score" class="form-label">Within Fire District?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="within" id="withinYes">
+                                    <label class="form-check-label" for="withinYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="within" id="withinNo">
+                                    <label class="form-check-label" for="withinNo">
+                                        No
+                                    </label>
+                                </div>
+
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

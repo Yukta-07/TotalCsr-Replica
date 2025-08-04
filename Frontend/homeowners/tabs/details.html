@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details</title>
+</head>
+<body>
+    <div class="accordion" id="accordionExample">
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseapplicant" aria-expanded="true" aria-controls="collapseapplicant">
+       Applicant Details
+      </button>
+    </h2>
+    <div id="collapseapplicant" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       <form id="formApplicant" class="needs-validation" novalidate>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <label for="prefix" class="form-label">Prefix</label>
+        <input type="text" class="form-control" id="prefix" name="quote_request.applicant_information.prefix" required>
+        <div class="invalid-feedback">Please enter your prefix</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="gender" class="form-label">Gender</label>
+        <input type="text" class="form-control" id="gender" name="quote_request.applicant_information.Gender" required>
+        <div class="invalid-feedback">Please enter your gender</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="education" class="form-label">Education</label>
+        <input type="text" class="form-control" id="education" name="quote_request.applicant_information.Education" required>
+        <div class="invalid-feedback">Please enter your education</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="name" class="form-label">First Name:</label>
+        <input type="text" class="form-control" id="name" name="quote_request.applicant_information.first_name" required>
+        <div class="invalid-feedback">Please enter your name</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="dob" class="form-label">DOB(dd/mm/yy)</label>
+        <input type="text" class="form-control" id="dob" name="quote_request.applicant_information.date_of_birth" required>
+        <div class="invalid-feedback">Please enter your DOB</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="industry" class="form-label">Industry</label>
+        <input type="text" class="form-control" id="industry" name="quote_request.applicant_information.industry" required>
+        <div class="invalid-feedback">Please enter your industry</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="middle" class="form-label">Middle Initial:</label>
+        <input type="text" class="form-control" id="middle" name="quote_request.applicant_information.Middle" required>
+        <div class="invalid-feedback">Please enter your middle name</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="maritalstatus" class="form-label">Marital Status</label>
+        <input type="text" class="form-control" id="maritalstatus" name="quote_request.applicant_information.marital_status" required>
+        <div class="invalid-feedback">Please enter your Marital Status</div>
+      </div>
+        <div class="col-md-4 mb-3">
+        <label for="occupation" class="form-label">Occupation</label>
+        <input type="text" class="form-control" id="occupation" name="quote_request.applicant_information.Occupation" required>
+        <div class="invalid-feedback">Please enter your occupation</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="lastname" class="form-label">Last Name</label>
+        <input type="text" class="form-control" id="lastname" name="quote_request.applicant_information.last_name" required>
+        <div class="invalid-feedback">Please enter your last Name</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="ssn" class="form-label">SSN</label>
+        <input type="text" class="form-control" id="ssn" name="quote_request.applicant_information.ssn" required>
+        <div class="invalid-feedback">Please enter your SSN</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="employer" class="form-label">Prior Employer(years)</label>
+        <input type="text" class="form-control" id="employer" name="quote_request.applicant_information.Employer" required>
+        <div class="invalid-feedback">Please enter your prior Employer</div>
+      </div>
+        <div class="col-md-3 mb-3">
+        <label for="suffix" class="form-label">Suffix</label>
+        <input type="text" class="form-control" id="suffix" name="quote_request.applicant_information.Suffix" required>
+        <div class="invalid-feedback">Please enter your suffix</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="DLstatus" class="form-label">DL Status</label>
+        <input type="text" class="form-control" id="DLstatus" name="quote_request.applicant_information.dl_status" required>
+        <div class="invalid-feedback">Please enter your DL Status</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="dl" class="form-label">DL#</label>
+        <input type="text" class="form-control" id="dl" name="quote_request.applicant_information.DL" required>
+        <div class="invalid-feedback">Please enter your DL</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="DLstate" class="form-label">DL STATE</label>
+        <input type="text" class="form-control" id="DLstate" name="quote_request.applicant_information.dl_state" required>
+        <div class="invalid-feedback">Please enter your DL State</div>
+      </div>
+    
+    </div>
+  </form>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseContact" aria-expanded="false" aria-controls="collapseContact">
+       Contact Information
+      </button>
+    </h2>
+    <div id="collapseContact" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <form id="formContact" class="needs-validation" novalidate>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <label for="address1" class="form-label">Address Line #1</label>
+        <input type="text" class="form-control" id="address1" name="quote_request.contact_information.address_line_1" required>
+        <div class="invalid-feedback">Please enter your Address Line 1.</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="address2" class="form-label">Address Line #2</label>
+        <input type="text" class="form-control" id="address2" name="quote_request.contact_information.address_line_2" required>
+        <div class="invalid-feedback">Please enter your last name.</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="unit" class="form-label">Unit</label>
+        <input type="text" class="form-control" id="unit" name="quote_request.contact_information.unit" required>
+        <div class="invalid-feedback">Please enter your unit.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="city" class="form-label">City</label>
+        <input type="text" class="form-control" id="city" name="quote_request.contact_information.city" required>
+        <div class="invalid-feedback">Please enter your city.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="state" class="form-label">State</label>
+        <input type="text" class="form-control" id="state" name="quote_request.contact_information.state" required>
+        <div class="invalid-feedback">Please enter your state.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="zip" class="form-label">Zip</label>
+        <input type="text" class="form-control" id="zip" name="quote_request.contact_information.zip_code" required>
+        <div class="invalid-feedback">Please enter your Zip.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="country" class="form-label">Country</label>
+        <input type="text" class="form-control" id="country" name="quote_request.contact_information.country" required>
+        <div class="invalid-feedback">Please enter your Country.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="city" class="form-label">Time @ Address</label>
+        <div class="row">
+        <div class="col-md-6">
+ <input type="text" class="form-control" id="timeMin" name="quote_request.contact_information.time_at_address" required>
+        </div>
+        <div class="col-md-6">
+ <input type="text" class="form-control" id="timeSec" name="quote_request.contact_information.time_at_address" required>
+        </div>
+        </div>
+        <div class="invalid-feedback">Please enter your time.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="text" class="form-control" id="email" name="quote_request.contact_information.email" required>
+        <div class="invalid-feedback">Please enter your Email.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="altEmail" class="form-label">Alt.Email</label>
+        <input type="text" class="form-control" id="altEmail" name="quote_request.contact_information.altEmail" required>
+        <div class="invalid-feedback">Please enter your alt. email.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="phone" class="form-label">Phone #</label>
+        <input type="text" class="form-control" id="phone" name="quote_request.contact_information.phone_number" required>
+        <div class="invalid-feedback">Please enter your Phone.</div>
+      </div>
+    </div>
+  </form>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDwelling" aria-expanded="false" aria-controls="collapseDwelling">
+        Dwelling Address (if different from above)
+      </button>
+    </h2>
+    <div id="collapseDwelling" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <form id="formDwelling" class="needs-validation" novalidate>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <label for="address1" class="form-label">Address Line #1</label>
+        <input type="text" class="form-control" id="address1" name="dwelling address.address line #1" required>
+        <div class="invalid-feedback">Please enter your Address Line 1.</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="address2" class="form-label">Address Line #2</label>
+        <input type="text" class="form-control" id="address2" name="dwelling address.address line #2" required>
+        <div class="invalid-feedback">Please enter your last name.</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="unit" class="form-label">Unit</label>
+        <input type="text" class="form-control" id="unit" name="unit" required>
+        <div class="invalid-feedback">Please enter your unit.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="city" class="form-label">City</label>
+        <input type="text" class="form-control" id="city" name="dwelling address.city" required>
+        <div class="invalid-feedback">Please enter your city.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="state" class="form-label">State</label>
+        <input type="text" class="form-control" id="state" name="dwelling address.state" required>
+        <div class="invalid-feedback">Please enter your state.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="zip" class="form-label">Zip</label>
+        <input type="text" class="form-control" id="zip" name="dwelling address.zip code" required>
+        <div class="invalid-feedback">Please enter your Zip.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="country" class="form-label">Country</label>
+        <input type="text" class="form-control" id="country" name="dwelling address.country" required>
+        <div class="invalid-feedback">Please enter your Country.</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="city" class="form-label">Time @ Address</label>
+        <div class="row">
+        <div class="col-md-6">
+ <input type="text" class="form-control" id="timeMin-1" name="dwelling address.time at address" required>
+        </div>
+        <div class="col-md-6">
+ <input type="text" class="form-control" id="timeSec-1" name="dwelling address.time at address" required>
+        </div>
+        </div>
+        <div class="invalid-feedback">Please enter your time.</div>
+      </div>
+    </div>
+  </form>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCoapplicant" aria-expanded="false" aria-controls="collapseCoapplicant">
+       Co-Applicant Details (if any)
+      </button>
+    </h2>
+    <div id="collapseCoapplicant" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       <form id="formCoApplicant" class="needs-validation" novalidate>
+    <div class="row">
+         <div class="col-md-4 mb-3">
+        <label for="co-relationship" class="form-label">Relationship</label>
+        <input type="text" class="form-control" id="co-relationship" name="co-applicant information.relationship" required>
+        <div class="invalid-feedback">Please enter your Relationship</div>
+      </div>
+      <div class="col-md-8"></div>
+      <div class="col-md-4 mb-3">
+        <label for="co-prefix" class="form-label">Prefix</label>
+        <input type="text" class="form-control" id="co-prefix" name="co-applicant information.prefix" required>
+        <div class="invalid-feedback">Please enter your prefix</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-gender" class="form-label">Gender</label>
+        <input type="text" class="form-control" id="co-gender" name="co-applicant information.gender" required>
+        <div class="invalid-feedback">Please enter your gender</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-education" class="form-label">Education</label>
+        <input type="text" class="form-control" id="co-education" name="co-applicant information.education" required>
+        <div class="invalid-feedback">Please enter your education</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-name" class="form-label">FName:</label>
+        <input type="text" class="form-control" id="co-Fname" name="co-applicant information.first name" required>
+        <div class="invalid-feedback">Please enter your name</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-dob" class="form-label">DOB(dd/mm/yy)</label>
+        <input type="text" class="form-control" id="co-dob" name="co-applicant information.date of birth" required>
+        <div class="invalid-feedback">Please enter your DOB</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-industry" class="form-label">Industry</label>
+        <input type="text" class="form-control" id="co-industry" name="co-applicant information.industry" required>
+        <div class="invalid-feedback">Please enter your industry</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-middle" class="form-label">Middle Initial:</label>
+        <input type="text" class="form-control" id="co-middle" name="co-middle" required>
+        <div class="invalid-feedback">Please enter your middle name</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-maritalstatus" class="form-label">Marital Status</label>
+        <input type="text" class="form-control" id="co-maritalstatus" name="co-applicant information.maritalstatus" required>
+        <div class="invalid-feedback">Please enter your Marital Status</div>
+      </div>
+        <div class="col-md-4 mb-3">
+        <label for="co-occupation" class="form-label">Occupation</label>
+        <input type="text" class="form-control" id="co-occupation" name="co-applicant information.occupation" required>
+        <div class="invalid-feedback">Please enter your occupation</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-lastname" class="form-label">LName</label>
+        <input type="text" class="form-control" id="co-lastname" name="co-applicant information.last name" required>
+        <div class="invalid-feedback">Please enter your last Name</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-ssn" class="form-label">SSN</label>
+        <input type="text" class="form-control" id="co-ssn" id="co-applicant information.ssn" required>
+        <div class="invalid-feedback">Please enter your SSN</div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <label for="co-employer" class="form-label">Prior Employer(years)</label>
+        <input type="text" class="form-control" id="co-employer" name="co-applicant information.employer" required>
+        <div class="invalid-feedback">Please enter your prior Employer</div>
+      </div>
+        <div class="col-md-3 mb-3">
+        <label for="co-suffix" class="form-label">Suffix</label>
+        <input type="text" class="form-control" id="co-suffix" id="co-applicant information.suffix" required>
+        <div class="invalid-feedback">Please enter your suffix</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="co-DLstatus" class="form-label">DL Status</label>
+        <input type="text" class="form-control" id="co-DLstatus" name="co-applicant information.DLstatus" required>
+        <div class="invalid-feedback">Please enter your DL Status</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="co-dl" class="form-label">DL#</label>
+        <input type="text" class="form-control" id="co-dl" name="co-applicant information.dl" required>
+        <div class="invalid-feedback">Please enter your DL</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <label for="DLstate" class="form-label">DL STATE</label>
+        <input type="text" class="form-control" id="DLstate" name="co-applicant information.DLstate" required>
+        <div class="invalid-feedback">Please enter your DL State</div>
+      </div>
+      <div class="col-md-6 mb-3">
+        <label for="co-email" class="form-label">Email</label>
+        <input type="text" class="form-control" id="co-email" id="co-applicant information.email" required>
+        <div class="invalid-feedback">Please enter your DL State</div>
+      </div>
+      <div class="col-md-6 mb-3">
+        <label for="co-altEmail" class="form-label">Alt. Email</label>
+        <input type="text" class="form-control" id="co-altEmail" name="co-applicant information.altEmail" required>
+        <div class="invalid-feedback">Please enter your DL State</div>
+      </div>
+      
+    </div>
+  </form>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

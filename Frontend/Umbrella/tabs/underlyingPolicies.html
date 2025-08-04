@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Underlying Policies</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingAuto">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseAuto" aria-expanded="true" aria-controls="collapseAuto">
+                    Auto
+                </button>
+            </h2>
+            <div id="collapseAuto" class="accordion-collapse collapse show" aria-labelledby="headingAuto"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="autoForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="auto-policy-no" class="form-label">Personal Auto Policy Number</label>
+                                <input type="text" class="form-control" name="auto-policy-no" id="auto-policy-no"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Personal Auto Policy Number</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="underlying-carrier" class="form-label">
+                                    Personal Auto Underlying Carrier</label>
+                                <input type="text" class="form-control" name="underlying-carrier" id="underlying-carrier"
+                                    required>
+                                <div class="invalid-feedback">Please enter your
+                                    Personal Auto Underlying Carrier</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingHomeowners">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseHomeowners" aria-expanded="true" aria-controls="collapseHomeowners">
+                  Homeowners
+                </button>
+            </h2>
+            <div id="collapseHomeowners" class="accordion-collapse collapse" aria-labelledby="headingHomeowners"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="HomeownersForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="homeowners-policy-no" class="form-label">Homeowners Policy Number</label>
+                                <input type="text" class="form-control" name="homeowners-policy-no" id="homeowners-policy-no"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Homeowners Policy Number</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="underlying-carrier-homeowners" class="form-label">
+                                    Homeowners Underlying Carrier</label>
+                                <input type="text" class="form-control" name="underlying-carrier-homeowners" id="underlying-carrier-homeowners"
+                                    required>
+                                <div class="invalid-feedback">Please enter your
+                                   Homeowners Underlying Carrier</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingFire">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseFire" aria-expanded="true" aria-controls="collapseFire">
+             Dwelling Fire
+                </button>
+            </h2>
+            <div id="collapseFire" class="accordion-collapse collapse" aria-labelledby="headingFire"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="FireForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="dwelling-policy-no" class="form-label">Dwelling Fire Policy Number</label>
+                                <input type="text" class="form-control" name="dwelling-policy-no" id="dwelling-policy-no"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Dwelling Fire Policy Number</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="underlying-carrier-dwelling" class="form-label">
+                                    Dwelling Fire Underlying Carrier</label>
+                                <input type="text" class="form-control" name="underlying-carrier-dwelling" id="underlying-carrier-dwelling"
+                                    required>
+                                <div class="invalid-feedback">Please enter your
+                                   Dwelling Fire Underlying Carrier</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingArticles">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseArticles" aria-expanded="true" aria-controls="collapseArticles">
+            Personal Articles
+                </button>
+            </h2>
+            <div id="collapseArticles" class="accordion-collapse collapse" aria-labelledby="headingArticles"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="ArticlesForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="articles-policy-no" class="form-label">Personal Articles Policy Number</label>
+                                <input type="text" class="form-control" name="articles-policy-no" id="articles-policy-no"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Personal Articles Policy Number</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="underlying-carrier-articles" class="form-label">
+                                    Personal Articles Underlying Carrier</label>
+                                <input type="text" class="form-control" name="underlying-carrier-articles" id="underlying-carrier-articles"
+                                    required>
+                                <div class="invalid-feedback">Please enter your
+                                   Personal Articles Underlying Carrier</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

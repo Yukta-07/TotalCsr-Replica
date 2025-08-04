@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policy Type Info</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionPolicyType">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseEffDate" aria-expanded="true" aria-controls="collapseEffDate">
+                    Effective Date Information
+                </button>
+            </h2>
+            <div id="collapseEffDate" class="accordion-collapse collapse show" data-bs-parent="#accordionPolicyType">
+                <div class="accordion-body">
+                    <form id="formEffDate" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="waiting-period" class="form-label d-block">Waiting Period</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="waiting-period"
+                                        id="30Day">
+                                    <label class="form-check-label" for="30Day">
+                                        Standard 30 Day Wait
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="waiting-period"
+                                        id="renewal">
+                                    <label class="form-check-label" for="renewal">
+                                      Renewal
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="waiting-period"
+                                        id="no-wait">
+                                    <label class="form-check-label" for="no-wait">
+                                       Loan Transaction - No Wait
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="eff-date" class="form-label">Effective Date (mm/dd/yyyy)</label>
+                                <input type="text" class="form-control" name="eff-date" id="eff-date"
+                                    required>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="insuranceMandatory" class="form-label d-block">Is insurance required under Mandatory Purchase?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="insuranceMandatory"
+                                        id="insuranceMandatoryYes">
+                                    <label class="form-check-label" for="insuranceMandatoryYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="insuranceMandatory"
+                                        id="insuranceMandatoryNo">
+                                    <label class="form-check-label" for="insuranceMandatoryNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsePropertyInfo" aria-expanded="false" aria-controls="collapsePropertyInfo">
+                Property Information
+                </button>
+            </h2>
+            <div id="collapsePropertyInfo" class="accordion-collapse collapse" data-bs-parent="#accordionPolicyType">
+                <div class="accordion-body">
+                       <form id="formPropertyInfo" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="isCondominium" class="form-label d-block">Is the building a condominium?</label>
+                                     <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isCondominium"
+                                        id="isCondominiumYes">
+                                    <label class="form-check-label" for="isCondominiumYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isCondominium"
+                                        id="isCondominiumNo">
+                                    <label class="form-check-label" for="isCondominiumNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="yr-built" class="form-label">Year Built</label>
+                                <input type="text" class="form-control" name="yr-built" id="yr-built"
+                                    required>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="isTenant" class="form-label d-block">Is the Insured a Tenant?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isTenant"
+                                        id="isTenantYes">
+                                    <label class="form-check-label" for="isTenantYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isTenant"
+                                        id="isTenantNo">
+                                    <label class="form-check-label" for="isTenantNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="rental-property" class="form-label d-block">Is the Building a Rental Property?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="rental-property"
+                                        id="rental-propertyYes">
+                                    <label class="form-check-label" for="rental-propertyYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="rental-property"
+                                        id="rental-propertyNo">
+                                    <label class="form-check-label" for="rental-propertyNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="nonprofit-entity" class="form-label d-block">Is the Insured a non-profit entity?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="nonprofit-entity"
+                                        id="nonprofit-entityYes">
+                                    <label class="form-check-label" for="nonprofit-entityYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="nonprofit-entity"
+                                        id="nonprofit-entityNo">
+                                    <label class="form-check-label" for="nonprofit-entityNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                             <div class="col-md-3 mb-4">
+                                <label for="property-purchase-date" class="form-label">Property Purchase Date (mm/dd/yyyy)</label>
+                                <input type="text" class="form-control" name="property-purchase-date" id="property-purchase-date"
+                                    required>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                             <div class="col-md-6 mb-4">
+                                <label for="isImprovedSubstantially" class="form-label d-block">Has the building been substantially improved since the original date of construction?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isImprovedSubstantially"
+                                        id="isImprovedSubstantiallyYes">
+                                    <label class="form-check-label" for="isImprovedSubstantiallyYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isImprovedSubstantially"
+                                        id="isImprovedSubstantiallyNo">
+                                    <label class="form-check-label" for="isImprovedSubstantiallyNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="yr-substantial-improvement" class="form-label">Year of Substantial Improvement</label>
+                                <input type="text" class="form-control" name="yr-substantial-improvement" id="yr-substantial-improvement"
+                                    required>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                             <div class="col-md-8 mb-4">
+                                <label for="requiredPolicy" class="form-label d-block">Has the applicant or their spouse ever had a lender required NFIP policy for the same property location?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="requiredPolicy"
+                                        id="requiredPolicyYes">
+                                    <label class="form-check-label" for="requiredPolicyYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="requiredPolicy"
+                                        id="requiredPolicyNo">
+                                    <label class="form-check-label" for="requiredPolicyNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseDisasterAssistance" aria-expanded="false" aria-controls="collapseDisasterAssistance">
+                  Disaster Assistance
+                </button>
+            </h2>
+            <div id="collapseDisasterAssistance" class="accordion-collapse collapse" data-bs-parent="#accordionPolicyType">
+                <div class="accordion-body">
+                      <form id="formAssistance" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                 <label for="disaster-assistance" class="form-label d-block">Is Insurance Required for Disaster Assistance?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="disaster-assistance"
+                                        id="disaster-assistanceYes">
+                                    <label class="form-check-label" for="disaster-assistanceYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="disaster-assistance"
+                                        id="disaster-assistanceNo">
+                                    <label class="form-check-label" for="disaster-assistanceNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                                </div>
+                                </div>
+                                </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coverage</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseCoverages" aria-expanded="true" aria-controls="collapseCoverages">
+                    Coverages
+                </button>
+            </h2>
+            <div id="collapseCoverages" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="row">
+                        <!-- Right column -->
+                        <div class="col-md-4">
+                            <div class="mb-3">
+                                <label for="Dwelling" class="form-label">Dwelling</label>
+                                <input type="text" class="form-control" id="Dwelling" name="Dwelling">
+                            </div>
+                            <div class="mb-3">
+                                <label for="Replacement" class="form-label">Est. Replacement Cost</label>
+                                <input type="text" class="form-control" id="Replacement" name="Replacement">
+                            </div>
+                            <div class="mb-3">
+                                <label for="Property" class="form-label">Personal Property</label>
+                                <input type="text" class="form-control" id="Property" name="narrative_additional_information.personal_property_value">
+                            </div>
+                            <div class="mb-3">
+                                <label for="Loss" class="form-label">Loss of Use</label>
+                                <input type="text" class="form-control" id="Loss" name="Loss">
+                            </div>
+                        </div>
+                        <div class="col-md-3"></div>
+                        <div class="col-md-4">
+                            <div class="mb-3">
+                                <label for="Liability" class="form-label">Personal Liability</label>
+                                <input type="text" class="form-control" id="Liability" name="narrative_additional_information.agency_guideline_limits.personal_liability">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="Medical" class="form-label">Medical Payments</label>
+                                <input type="text" class="form-control" id="Medical" name="narrative_additional_information.agency_guideline_limits.medical_payments">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="Perils" class="form-label">All Perils Deductible</label>
+                                <input type="text" class="form-control" id="Perils" name="narrative_additional_information.agency_guideline_limits.all_perils_deductible">
+                            </div>
+                            <div class="mb-3">
+                                <label for="Theft" class="form-label">Theft Deductible</label>
+                                <input type="text" class="form-control" id="Theft" name="Theft">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseCredits" aria-expanded="false" aria-controls="collapseCredits">
+                    Credits
+                </button>
+            </h2>
+            <div id="collapseCredits" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="row">
+  <!-- Left column -->
+                    <div class="col-md-4 mt-4">
+                        <div>Credits (select all that apply)</div>
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="Discount" name="Discount">
+                                <label class="form-check-label" for="Discount">
+                                    Multipolicy Discount
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="Smoker" name="Smoker">
+                                <label class="form-check-label" for="Smoker">
+                                    Non-Smoker
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="Retirees" name="Retirees">
+                                <label class="form-check-label" for="Retirees">
+                                    Retirees Credit
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="Mature" name="Mature">
+                                <label class="form-check-label" for="Mature">
+                                    Mature Discount
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="Retirement" name="Retirement">
+                                <label class="form-check-label" for="Retirement">
+                                    Retirement Community
+                                </label>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-md-6 mt-4">
+                        <div>Protective Devises (select all that apply)</div>
+                        <div class="row">
+                            <div class="col-md-4">
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="smokeDetector" name="smokeDetector">
+                                <label class="form-check-label" for="smokeDetector">
+                                   Smoke Detector
+                                </label>
+                            </div>
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="localAlarm" name="localAlarm">
+                                <label class="form-check-label" for="localAlarm">
+                                   Local Alarm
+                                </label>
+                            </div>
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="sprinkler" name="sprinkler">
+                                <label class="form-check-label" for="sprinkler">
+                                   Sprinkler
+                                </label>
+                            </div>
+                                  
+                            </div>
+                            <div class="col-md-4">
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="extinguisher" name="extinguisher">
+                                <label class="form-check-label" for="extinguisher">
+                                    Fire Extinguisher
+                                </label>
+                            </div>
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="centralTheft" name="centralTheft">
+                                <label class="form-check-label" for="centralTheft">
+                                    Central Theft
+                                </label>
+                            </div>
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="other" name="other">
+                                <label class="form-check-label" for="other">
+                                   Other
+                                </label>
+                            </div>
+                                  
+                            </div>
+                            <div class="col-md-4">
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="deadBolt" name="deadBolt">
+                                <label class="form-check-label" for="deadBolt">
+                                   Dead Bolt
+                                </label>
+                            </div>
+                                  <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="centralFire" name="centralFire">
+                                <label class="form-check-label" for="centralFire">
+                                   Central Fire
+                                </label>
+                            </div>
+                            </div>
+                            
+                        </div>
+                       <div class="col-md-6 mt-2">
+                        <label for="otherDescription">If Other, Description:</label>
+                        <input type="text" class="form-control" id="ifother-description" name="ifother-description">
+                       </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

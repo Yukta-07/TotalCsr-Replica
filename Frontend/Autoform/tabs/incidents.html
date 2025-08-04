@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incidents</title>
+</head>
+
+<body>
+    <div>
+        <h2>Accidents</h2>
+        <hr />
+        <form id="formAccidents">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="acc-date" class="form-label">Date of Acc.</label>
+                    <input type="text" class="form-control" id="acc-date" required>
+                    <div class="invalid-feedback">Please enter your Date of Acc.</div>
+                            <small class="text-muted">(mm/dd/yyyy)</small>
+                        </div>
+                        <div class="col-md-6">
+                             <label for="driver" class="form-label">Driver</label>
+                    <input type="text" class="form-control" id="driver" required>
+                    <div class="invalid-feedback">Please enter your Driver</div>
+                            <small>(first name)</small>
+                        </div>
+                    </div>
+                   
+                </div>
+                <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="acc-description" class="form-label">Acc. Description</label>
+                    <input type="text" class="form-control" id="acc-description" required>
+                    <div class="invalid-feedback">Please enter your Date of Acc. Description</div>
+                            <small class="text-muted">(mm/dd/yyyy)</small>
+                        </div>
+                        <div class="col-md-6">
+                             <label for="pd" class="form-label">PD Amount</label>
+                    <input type="text" class="form-control" id="pd" required>
+                    <div class="invalid-feedback">Please enter your PD Amount</div>
+                            <small>(first name)</small>
+                        </div>
+                    </div>
+                   
+                </div>
+                <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="BI" class="form-label">BI Amount</label>
+                    <input type="text" class="form-control" id="BI" required>
+                    <div class="invalid-feedback">Please enter your BI Amount</div>
+                            
+                        </div>
+                        <div class="col-md-6">
+                             <label for="collision" class="form-label">Collision Amt.</label>
+                    <input type="text" class="form-control" id="collision" required>
+                    <div class="invalid-feedback">Please enter your Collision Amt.</div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="MP" class="form-label">MP Amount</label>
+                    <input type="text" class="form-control" id="MP" required>
+                    <div class="invalid-feedback">Please enter your MP Amount</div>
+                        
+                        </div>
+                        <div class="col-md-6">
+                             <label for="Vehicle-involved" class="form-label">Vehicle Involved</label>
+                    <input type="text" class="form-control" id="Vehicle-involved" required>
+                    <div class="invalid-feedback">Please enter your Collision Amt.</div>
+                          <small class="text-muted">(list number)</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <!-- Violations  -->
+    <div class="violations my-4">
+        <h2>Violations</h2>
+             <hr />
+        <form id="formViolations">
+            <div class="row">
+     <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="viol" class="form-label">Date of Viol.</label>
+                    <input type="text" class="form-control" id="viol" required>
+                    <div class="invalid-feedback">Please enter your Date of Viol.</div>
+                        <small class="text-muted">(mm/dd/yyyy)</small>
+                        </div>
+                        <div class="col-md-6">
+                             <label for="Vehicle-involved" class="form-label">Vehicle Involved</label>
+                    <input type="text" class="form-control" id="Vehicle-involved" required>
+                    <div class="invalid-feedback">Please enter your Collision Amt.</div>
+                          <small class="text-muted">(first name)</small>
+                        </div>
+                    </div>
+                   
+                </div>
+            <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="violdesc" class="form-label">Viol. Description</label>
+                    <input type="text" class="form-control" id="violdesc" required>
+                    <div class="invalid-feedback">Please enter your Viol. Description</div>
+                        
+                        </div>
+                       
+                    </div>
+                   
+                </div>
+            </div>
+       
+        </form>
+    </div>
+<!-- Comp Losses  -->
+  <div class="violations my-4">
+        <h2>Comp Losses</h2>
+             <hr />
+        <form id="formLosses">
+            <div class="row">
+     <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="loss" class="form-label">Date of Loss.</label>
+                    <input type="text" class="form-control" id="loss" required>
+                    <div class="invalid-feedback">Please enter yourDate of Loss</div>
+                        <small class="text-muted">(mm/dd/yyyy)</small>
+                        </div>
+                        <div class="col-md-6">
+                             <label for="driver-loss" class="form-label">Driver</label>
+                    <input type="text" class="form-control" id="driver-loss" required>
+                    <div class="invalid-feedback">Please enter your Driver</div>
+                          <small class="text-muted">(first name)</small>
+                        </div>
+                    </div>
+                   
+                </div>
+            <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="lossdesc" class="form-label">Loss Description</label>
+                    <input type="text" class="form-control" id="lossdesc" required>
+                    <div class="invalid-feedback">Please enter your Loss Descriptionn</div>
+                        </div>
+                        <div class="col-md-6">
+                             <label for="amt" class="form-label">Amount</label>
+                    <input type="text" class="form-control" id="amt" required>
+                    <div class="invalid-feedback">Please enter your Viol. Description</div>
+                        </div>
+                    </div>
+                </div>
+            <div class="col-md-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                             <label for="Vehicle-involved" class="form-label">Vehicle Involved:</label>
+                    <input type="text" class="form-control" id="Vehicle-involved" required>
+                    <small class="text-muted">(list number)</small>
+                    <div class="invalid-feedback">Please enter your Loss Descriptionn</div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>

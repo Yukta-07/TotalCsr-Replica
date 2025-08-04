@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coverages</title>
+</head>
+
+<body>
+  <div class="accordion" id="accordionExample">
+    <div class="accordion-item m-2 rounded">
+      <h2 class="accordion-header">
+        <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+          data-bs-target="#collapseCoverage" aria-expanded="true" aria-controls="collapseCoverage">
+          Coverages
+        </button>
+      </h2>
+      <div id="collapseCoverage" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <form id="formCoverage">
+            <div class="row">
+              <div class="col-md-3 mb-4">
+                <label for="coverageA" class="form-label">Coverage A - Dwelling</label>
+                <input type="text" class="form-control" name="coverageA" id="coverageA" required>
+                <div class="invalid-feedback">Please enter Coverage A - Dwelling</div>
+              </div>
+              <div class="col-md-3 mb-4">
+                <label for="coverageB" class="form-label">Coverage B - Other Structures</label>
+                <input type="text" class="form-control" name="coverageB" id="coverageB" required>
+                <div class="invalid-feedback">Please enter Coverage B - Other Structures</div>
+              </div>
+              <div class="col-md-3 mb-4">
+                <label for="coverageC" class="form-label">Coverage C - Personal Property</label>
+                <input type="text" class="form-control" name="coverageC" id="coverageC" required>
+                <div class="invalid-feedback">Please enter Coverage C - Personal Property</div>
+              </div>
+              <div class="col-md-3 mb-4">
+                <label for="coverageD" class="form-label">Coverage D - Loss of Rent</label>
+                <input type="text" class="form-control" name="coverageD" id="coverageD" required>
+                <div class="invalid-feedback">Please enter Coverage D - Loss of Rent</div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <label for="liability" class="form-label">Liability</label>
+                <input type="text" class="form-control" name="liability" id="liability" required>
+                <div class="invalid-feedback">Please enter Liability</div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <label for="medical-payments" class="form-label">Medical Payments</label>
+                <input type="text" class="form-control" name="medical-payments" id="medical-payments" required>
+                <div class="invalid-feedback">Please enter Medical Payments</div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <label for="deductible" class="form-label">All Perils Deductible</label>
+                <input type="text" class="form-control" name="deductible" id="deductible" required>
+                <div class="invalid-feedback">Please enter All Perils Deductible</div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item m-2 rounded">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+          data-bs-target="#collapseOptional" aria-expanded="false" aria-controls="collapseOptional">
+          Optional Coverages
+        </button>
+      </h2>
+      <div id="collapseOptional" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <form action="" id="formOptional">
+            <div class="row">
+              <div class="col-md-4 mb-4">
+                <label for="extended-liability" class="form-label">Extended Liability Coverage</label>
+                <input type="text" class="form-control" name="extended-liability" id="extended-liability" required>
+                <div class="invalid-feedback">Please enter Extended Liability Coverage</div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                <label for="extended-dwelling" class="form-label">Extended Dwelling Coverage</label>
+                <input type="text" class="form-control" name="extended-dwelling" id="extended-dwelling" required>
+                <div class="invalid-feedback">Please enter Extended Dwelling Coverage</div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <label for="ordinance" class="form-label">Ordinance or Law</label>
+                <input type="text" class="form-control" name="ordinance" id="ordinance" required>
+                <div class="invalid-feedback">Please enter Ordinance or Law</div>
+              </div>
+              <div class="col-md-3 mb-4">
+                <label for="backup" class="form-label">Water & Sewer Backup</label>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="backup" id="backupYes">
+                  <label class="form-check-label" for="backupYes">
+                    Yes
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="backup" id="backupNo">
+                  <label class="form-check-label" for="backupNo">
+                    No
+                  </label>
+                </div>
+              </div>
+              <div class="col-md-3 mb-4">
+                <label for="theft" class="form-label">On-Premises Theft</label>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="theft" id="theftYes">
+                  <label class="form-check-label" for="theftYes">
+                    Yes
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="theft" id="theftNo">
+                  <label class="form-check-label" for="theftNo">
+                    No
+                  </label>
+                </div>
+              </div>
+              <div class="col-md-3 mb-4">
+                <label for="personalInjury" class="form-label">Personal Injury</label>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="personalInjury" id="personalInjuryYes">
+                  <label class="form-check-label" for="personalInjuryYes">
+                    Yes
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="personalInjury" id="personalInjuryNo">
+                  <label class="form-check-label" for="personalInjuryNo">
+                    No
+                  </label>
+                </div>
+              </div>
+              <div class="col-md-3 mb-4">
+                <label for="roof" class="form-label">ACV Roof</label>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="roof" id="roofYes">
+                  <label class="form-check-label" for="roofYes">
+                    Yes
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="roof" id="roofNo">
+                  <label class="form-check-label" for="roofNo">
+                    No
+                  </label>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+
+</html>

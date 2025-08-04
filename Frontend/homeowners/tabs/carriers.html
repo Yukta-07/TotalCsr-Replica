@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carriers</title>
+</head>
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseBirdclaw" aria-expanded="true" aria-controls="collapseBirdclaw">
+                    Birdclaw Insurance
+                </button>
+            </h2>
+            <div id="collapseBirdclaw" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formBirdclaw" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-3">
+                                <label for="agentNumber" class="form-label">Agent Number</label>
+                                <input type="text" class="form-control" id="agentNumber"  name="agentNumber" required>
+                                <div class="invalid-feedback">Please enter your Agent Number</div>
+                            </div>
+                            <div class="col-md-8"></div>
+                            <div class="col-md-3 mb-3">
+                                <label for="previousAddress" class="form-label">Previous Street Address</label>
+                                <input type="text" class="form-control" id="previousAddress" name="previousAddress" required>
+                                <div class="invalid-feedback">Please enter your Previous Address</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="previousCity" class="form-label">Previous City</label>
+                                <input type="text" class="form-control" id="previousCity"  name="previousCity" required>
+                                <div class="invalid-feedback">Please enter your Previous City</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="previousState" class="form-label">Previous State</label>
+                                <input type="text" class="form-control" id="previousState" name="previousState"  required>
+                                <div class="invalid-feedback">Please enter your Previous State</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="zipCode" class="form-label">Previous Zip Code</label>
+                                <input type="text" class="form-control" id="zipCode" name="zipCode" required>
+                                <div class="invalid-feedback">Please enter your Previous Zip Code</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="bicycles" class="form-label">Bicycles</label>
+                                <input type="text" class="form-control" id="bicycles" name="bicycles" required>
+                                <div class="invalid-feedback">Please enter the field</div>
+                            </div>
+                            <div class="col-md-3 mb-3 mt-2">
+                                <label class="form-label d-block">Family Cyber Protection</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="cyberProtection"
+                                        id="cyberProtectionYes" value="yes">
+                                    <label class="form-check-label" for="cyberProtectionYes">Yes</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="cyberProtection"
+                                        id="cyberProtectionNo" value="no">
+                                    <label class="form-check-label" for="cyberProtectionNo">No</label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3 mt-2">
+                                <label class="form-label d-block">Equipment Breakdown Enhancement</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="equipment" id="equipmentYes"
+                                        value="yes">
+                                    <label class="form-check-label" for="equipmentYes">Yes</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="equipment" id="equipmentNo"
+                                        value="no">
+                                    <label class="form-check-label" for="equipmentNo">No</label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3 mt-2">
+                                <label class="form-label d-block">Service Line Enhancement</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="service" id="serviceYes"
+                                        value="yes">
+                                    <label class="form-check-label" for="serviceYes">Yes</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="service" id="serviceNo"
+                                        value="no">
+                                    <label class="form-check-label" for="serviceNo">No</label>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseFreedom" aria-expanded="true" aria-controls="collapseFreedom">
+                    Freedom Singular
+                </button>
+            </h2>
+            <div id="collapseFreedom" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formFreedom" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-3">
+                                <label for="effDate" class="form-label">Effective Date (mm/dd/yyyy):</label>
+                                <input type="text" class="form-control" id="effDate" name="effDate" required>
+                                <div class="invalid-feedback">Please enter your Effective Date</div>
+                                <small class="text-muted">(must be within 60 days of today)</small>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="previousAddressNo" class="form-label">Previous Address Street Number</label>
+                                <input type="text" class="form-control" id="previousAddressNo" name="previousAddressNo" required>
+                                <div class="invalid-feedback">Please enter your Previous Address Street Number</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="previousStreetName" class="form-label">Previous Address Street Name</label>
+                                <input type="text" class="form-control" id="previousStreetName" name="previousStreetName" required>
+                                <div class="invalid-feedback">Please enter your Previous Address Street Name</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="previousAddCity" class="form-label">Previous Address City</label>
+                                <input type="text" class="form-control" id="previousAddCity" name="previousAddCity" required>
+                                <div class="invalid-feedback">Please enter your Previous Address City</div>
+                            </div>
+                            <div class="col-md-3"></div>
+                            <div class="col-md-3 mb-3">
+                                <label for="previousAddstate" class="form-label">Previous Address State</label>
+                                <input type="text" class="form-control" id="previousAddState" name="previousAddState" required>
+                                <div class="invalid-feedback">Please enter your Previous Address State</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="prevzipCode" class="form-label">Previous Address Zip Code</label>
+                                <input type="text" class="form-control" id="prevzipCode" name="prevzipCode" required>
+                                <div class="invalid-feedback">Please enter your Previous Address Zip Code</div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="prevCountry" class="form-label">Previous Address County</label>
+                                <input type="text" class="form-control" id="prevCountry" name="prevCountry" required>
+                                <div class="invalid-feedback">Please enter the Previous Address County</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseSafety" aria-expanded="true" aria-controls="collapseSafety">
+                    Safety Company
+                </button>
+            </h2>
+            <div id="collapseSafety" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-3 mb-3">
+                            <label for="agentId" class="form-label">Agent ID</label>
+                            <input type="text" class="form-control" id="agentId" name="agentId" required>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <label for="agentName" class="form-label">Agent Name</label>
+                            <input type="text" class="form-control" id="agentName" name="agentName" required>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <label for="foundation" class="form-label">Foundation Types (select all that apply)</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="basement" id="basement">
+                                <label class="form-check-label" for="basement">
+                                    Basement
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="crawlSpace" name="crawlSpace">
+                                <label class="form-check-label" for="crawlSpace">
+                                    Crawl Space
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="slab" name="slab">
+                                <label class="form-check-label" for="slab">
+                                    Slab
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <label for="fullBaths" class="form-label"># of Full Baths</label>
+                            <input type="text" class="form-control" id="fullBaths" name="fullBaths" required>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Would you like to go with 70% of dwelling amount
+                                        for Personal property?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="personal" id="personalYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="personalYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="personal" id="personalNo"
+                                            value="no">
+                                        <label class="form-check-label" for="personalNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="col-md-3"></div>
+                        <div class="col-md-3 mb-3">
+                            <label for="halfBaths" class="form-label"># of Half Baths</label>
+                            <input type="text" class="form-control" id="halfBaths" name="halfBaths" required>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <label for="Baths" class="form-label"># of 3/4 Baths</label>
+                            <input type="text" class="form-control" id="Baths" name="Baths" required>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Special Personal Property</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="special" id="specialYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="specialYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="special" id="specialNo"
+                                            value="no">
+                                        <label class="form-check-label" for="specialNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3"></div>
+                        <div class="col-md-3 mb-3">
+                            <label for="policyNo" class="form-label">Policy Number of Other Safety Policy</label>
+                            <input type="text" class="form-control" id="policyNo" name="policyNo" required>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <label for="otherPolicy" class="form-label">Other Policy Type</label>
+                            <input type="text" class="form-control" id="otherPolicy" name="otherPolicy" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Are any of the dogs on the premises one of the
+                                        following breeds:
+                                        Akita Alaskan Malamute, American Bull Terrier, American Staffordshire Terrier,
+                                        Bull Mastiff, Chow Chow, Doberman Pinscher, Pit Bull, Presa Canario, Rottweiler,
+                                        Staffordshire Bull Terrier, Wolf Hybrid?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="check" id="checkYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="checkYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="check" id="checkNo"
+                                            value="no">
+                                        <label class="form-check-label" for="checkNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="col-md-6"></div>
+                        <div class="col-md-6 mb-3">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Has any dog on the premises ever bitten to the
+                                        point of breaking skin?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="special" id="specialYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="specialYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="special" id="specialNo"
+                                            value="no">
+                                        <label class="form-check-label" for="specialNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseJourneyer" aria-expanded="true" aria-controls="collapseJourneyer">
+                    Journeyer's
+                </button>
+            </h2>
+            <div id="collapseJourneyer" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="row">
+                        <!-- left column -->
+                        <div class="col-md-7">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="agentCode" class="form-label">Agent Code</label>
+                                    <input type="text" class="form-control" id="agentCode" name="agentCode" required>
+                                     <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Do you have a Journeyer's Dwelling Fire/Homesaver Policy?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="homesaver" id="homesaverYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="homesaverYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="homesaver" id="homesaverNo"
+                                            value="no">
+                                        <label class="form-check-label" for="homesaverNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                                     <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Do you have a Journeyer's Personal Umbrella Policy?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="umbrella" id="umbrellaYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="umbrellaYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="umbrella" id="umbrellaNo"
+                                            value="no">
+                                        <label class="form-check-label" for="umbrellaNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label d-block">Do you have a Journeyer's Auto Policy?</label>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="autopolicy"
+                                            id="autopolicyYes" value="yes">
+                                        <label class="form-check-label" for="autopolicyYes">Yes</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="autopolicy" id="autopolicyNo"
+                                            value="no">
+                                        <label class="form-check-label" for="autopolicyNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Was this property purchased as a foreclosure or short sale in the past 12 months?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="sale" id="saleYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="saleYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="sale" id="saleNo"
+                                            value="no">
+                                        <label class="form-check-label" for="saleNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Do you or any household member own one or more of the following breeds or a mix of one of these breeds of dog?
+                                         Akita Alaskan Malamute, American Bull Terrier, American Staffordshire Terrier, Bull Mastiff, Chow Chow, Doberman Pinscher, Pit Bull, 
+                                         Presa Canario, Rottweiler, Staffordshire Bull Terrier, Wolf Hybrid?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="breed" id="breedYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="breedYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="breed" id="breedNo"
+                                            value="no">
+                                        <label class="form-check-label" for="breedNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Do you or any household member own an animal that is vicious or has previously bitten or injured?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="injured" id="injuredYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="injuredYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="injured" id="injuredNo"
+                                            value="no">
+                                        <label class="form-check-label" for="injuredNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Right Column  -->
+                        <div class="col-md-5">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="autoNo" class="form-label">Enter the Auto Policy Number</label>
+                                   
+                                     <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Do you have a Journeyer's Personal Article Floater Policy?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="article" id="articleYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="articleYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="article" id="articleNo"
+                                            value="no">
+                                        <label class="form-check-label" for="articleNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                                     <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label d-block">Do you have a Journeyer's Boat/Yacht Policy?</label>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="boat" id="boatYes"
+                                            value="yes">
+                                        <label class="form-check-label" for="boatYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="boat" id="boatNo"
+                                            value="no">
+                                        <label class="form-check-label" for="boatNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" id="autoNo" name="autoNo" required>
+                                     <small class="text-muted">(applicable if Journeyer's Auto Policy is Yes)</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

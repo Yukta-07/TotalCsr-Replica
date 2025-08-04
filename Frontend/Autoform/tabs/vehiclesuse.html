@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Use</title>
+</head>
+
+<body class="p-4">
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUse"
+                    aria-expanded="true" aria-controls="collapseUse">
+                    Use
+                </button>
+            </h2>
+            <div id="collapseUse" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="container p-4">
+                        <div class="row mb-4">
+                            <div class="col-md-3">
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #1</h4>
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #2 (if applicable)</h4>
+                            </div>
+
+                            <form>
+                                <div class="row">
+
+                                    <!-- Vehicle Use-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Vehicle Use</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="use-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="use-2">
+                                    </div>
+                                    <!-- Miles One Way-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Miles One Way</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="oneway-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="oneway-2">
+                                    </div>
+                                    <!-- # Days/Week-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label"># Days/Week</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="week-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="week-2">
+                                    </div>
+                                    <!-- # Weeks/Month-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label"># Weeks/Month</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="month-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="month-2">
+                                    </div>
+                                    <!-- Annual Miles-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Annual Miles</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="annual-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="annual-2">
+                                    </div>
+                                    <!-- Ownership Type  -->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Ownership Type</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="own1" value="Owned">
+                                            <label class="form-check-label">Owned</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="own1" value="Lien">
+                                            <label class="form-check-label">Lien</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="own2" value="Owned">
+                                            <label class="form-check-label">Owned</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="own2" value="Lien">
+                                            <label class="form-check-label">Lien</label>
+                                        </div>
+                                    </div>
+                                    <!-- Car Pool-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Car Pool</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="carpool-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="carpool-2">
+                                    </div>
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseRating" aria-expanded="false" aria-controls="collapseRating">
+                   Rating Info
+                </button>
+            </h2>
+            <div id="collapseRating" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="container p-4">
+                        <div class="row mb-4">
+                            <div class="col-md-3">
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #1</h4>
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #2 (if applicable)</h4>
+                            </div>
+
+                            <form>
+                                <div class="row mt-4">
+                                    <!-- Current Odometer-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Current Odometer</label>
+                                    </div>
+                                      <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="odometer-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="odometer-2">
+                                    </div>
+                                    <!-- Performance-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Performance</label>
+                                    </div>
+                                      <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="perfomance-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="perfomance-2">
+                                    </div>
+                                  
+                                    <!-- Modifications Value-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Modifications Value</label>
+                                    </div>
+                                      <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="modifications-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="modifications-2">
+                                    </div>
+                                    <!-- Was the car new?-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Was the car new?</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="carnew1" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="carnew1" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="carnew2" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="carnew2" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                    <!--Alternate Garage-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Alternate Garage</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" name="garage1">
+                                        </div>
+                                    </div>
+                                     <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" name="garage2">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                         <label class="form-label">Used For Delivery</label>
+                                    </div>
+                                  <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" name="delivery1">
+                                        </div>
+                                    </div>
+                                     <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" name="delivery2">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                         <label class="form-label">Prior Damage Present</label>
+                                    </div>
+                                  <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" name="damage1">
+                                        </div>
+                                    </div>
+                                     <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" name="damage2">
+                                        </div>
+                                    </div>
+                             
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+      <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLocation" aria-expanded="false" aria-controls="collapseLocation">
+       Alternate Garage Location
+      </button>
+    </h2>
+    <div id="collapseLocation" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       <form>
+        <div class="row">
+                                    <div class="col-md-3 mb-4">
+                                        <label class="form-label">Address Line #1:</label>
+                                         <input type="text" class="form-control" name="add-1">
+                                    </div>
+                                    <div class="col-md-3 mb-4">
+                                         <label class="form-label">Unit#</label>
+                                         <input type="text" class="form-control" name="unit-1">
+                                    </div>
+                                    <div class="col-md-3 mb-4">
+                                        <label class="form-label">Address Line #2:</label>
+                                         <input type="text" class="form-control" name="add-2">
+                                    </div>
+                                    <div class="col-md-3 mb-4">
+                                        <label class="form-label">City:</label>
+                                         <input type="text" class="form-control" name="city">
+                                    </div>
+                                    <div class="col-md-3 mb-4">
+                                        <label class="form-label">State:</label>
+                                         <input type="text" class="form-control" name="state">
+                                    </div>
+                                    <div class="col-md-3 mb-4">
+                                        <label class="form-label">Country:</label>
+                                         <input type="text" class="form-control" name="country">
+                                    </div>
+                                    <div class="col-md-3 mb-4">
+                                        <label class="form-label">Zip:</label>
+                                         <input type="text" class="form-control" name="zip">
+                                    </div>
+        </div>
+
+       </form>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

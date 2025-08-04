@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Driver Info Form</title>
+</head>
+<body class="p-4">
+  <div class="h-100 overflow-auto">
+  <div class="container p-4 px-2" >
+    <div class="row mb-4">
+      <div class="col text-center">
+        <h4>Primary Insured</h4>
+      </div>
+      <div class="col text-center">
+        <h4>Co-Applicant/Driver #2</h4>
+      </div>
+    </div>
+    <form>
+   <div class="row">
+        <!-- firstname  -->
+        <div class="col-md-4 mb-4">
+             <label class="form-label">First Name</label>
+        </div>
+        <div class="col-md-4 mb-4">
+            <input type="text" class="form-control" name="firstnamePrimary">
+        </div>
+        <div class="col-md-4 mb-4">
+            <input type="text" class="form-control" name="firstnameDriver">
+        </div>
+        <!-- lastname  -->
+        <div class="col-md-4  mb-4">
+             <label class="form-label">Last Name</label>
+        </div>
+        <div class="col-md-4 mb-4">
+            <input type="text" class="form-control" name="lastnamePrimary">
+        </div>
+        <div class="col-md-4 mb-4">
+            <input type="text" class="form-control" name="lastnameDriver">
+        </div>
+        <!-- Rated driver  -->
+        <div class="col-md-4  mb-4">
+              <label class="form-label d-block">Rated Driver</label>
+        </div>
+        <div class="col-md-4 mb-4">
+           <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="rated1" value="rated">
+              <label class="form-check-label">Rated</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="rated1" value="non-rated">
+              <label class="form-check-label">Non-Rated</label>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="rated2" value="rated">
+              <label class="form-check-label">Rated</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="rated2" value="non-rated">
+              <label class="form-check-label">Non-Rated</label>
+            </div>
+        </div>
+        <!-- relationship  -->
+<div class="col-md-4 mb-4">
+     <label class="form-label">Relationship</label>
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="rel-primary">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="rel-driver">
+</div>
+        <!-- Gender-->
+<div class="col-md-4 mb-4">
+     <label class="form-label">Gender</label>
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="gender-primary">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="gender-driver">
+</div>
+        <!-- Marital status-->
+<div class="col-md-4 mb-4">
+     <label class="form-label">Marital Status</label>
+           
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control" id="status-primary">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="status-driver">
+</div>
+        <!--DOB-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">DOB (mm/dd/yyyy)</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control" id="dob-primary">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="dob-driver">
+</div>
+        <!--SSN-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">SSN</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control" id="ssn-primary">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="ssn-driver">
+</div>
+        <!--DL status-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">DL Status</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control"  id="dl-primary">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="dl-driver">
+</div>
+        <!--Age Licenced-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Age Licenced</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control"  id="age-1">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="age-2">
+</div>
+        <!--DL -->
+<div class="col-md-4 mb-4">
+ <label class="form-label">DL #</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control"  id="dl-1">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="dl-2">
+</div>
+        <!--DL state-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">DL State</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control"  id="dlstate-1">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="dlstate-2">
+</div>
+        <!--License Sus/Rev-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">License Sus/Rev</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="susp1" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="susp1" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+<div class="col-md-4 mb-4">
+     <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="susp2" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="susp2" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+        <!--SR-22 Required-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">SR-22 Required</label>       
+</div>
+<div class="col-md-4 mb-4">
+       <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="sr-1" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="sr-1" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+<div class="col-md-4 mb-4">
+ <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="sr-2" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="sr-2" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+        <!--Occupation Industry-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Occupation Industry</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control"  id="occupation-1">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="occupation-2">
+</div>
+        <!--Occupation Title-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Occupation Title</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control"  id="title-1">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="title-2">
+</div>
+        <!--Defensive Driver (mm/dd/yyyy)-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Defensive Driver (mm/dd/yyyy)</label>       
+</div>
+<div class="col-md-4 mb-4">
+      <input type="text" class="form-control"  id="def-1">
+</div>
+<div class="col-md-4 mb-4">
+     <input type="text" class="form-control" id="def-2">
+</div>
+        <!--Good Student-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Good Student</label>       
+</div>
+<div class="col-md-4 mb-4">
+       <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="student-1" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="student-1" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+<div class="col-md-4 mb-4">
+ <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="student-2" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="student-2" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+        <!--Student > 100 miles-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Student > 100 miles</label>       
+</div>
+<div class="col-md-4 mb-4">
+       <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="miles100-1" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="miles100-1" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+<div class="col-md-4 mb-4">
+ <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="miles100-2" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="miles100-2" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+        <!--Driver Education-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Driver Education</label>       
+</div>
+<div class="col-md-4 mb-4">
+       <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="education-1" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="education-1" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+<div class="col-md-4 mb-4">
+ <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="education-2" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="education-2" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+        <!--Good Driver-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Good Driver</label>       
+</div>
+<div class="col-md-4 mb-4">
+       <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="goodDriver-1" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="goodDriver-1" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+<div class="col-md-4 mb-4">
+ <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="goodDriver-2" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="goodDriver-2" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+        <!--Mature Driver-->
+<div class="col-md-4 mb-4">
+ <label class="form-label">Mature Driver</label>       
+</div>
+<div class="col-md-4 mb-4">
+       <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="matureDriver-1" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="matureDriver-1" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+<div class="col-md-4 mb-4">
+ <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="matureDriver-2" value="yes">
+              <label class="form-check-label">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="matureDriver-2" value="no">
+              <label class="form-check-label">No</label>
+            </div>
+</div>
+
+    </div>
+
+    </form>
+  </div>
+  </div>
+
+</body>
+</html>

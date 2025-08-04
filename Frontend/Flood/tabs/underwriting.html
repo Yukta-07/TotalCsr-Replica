@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwriting</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionUnderwriting">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseBuildingInfo" aria-expanded="true" aria-controls="collapseBuildingInfo">
+                    Building Information
+                </button>
+            </h2>
+            <div id="collapseBuildingInfo" class="accordion-collapse collapse show"
+                data-bs-parent="#accordionUnderwriting">
+                <div class="accordion-body">
+                    <form id="formBuildingInfo" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="building-purpose" class="form-label d-block">Building Purpose</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-purpose" id="mixed-use">
+                                    <label class="form-check-label" for="mixed-use">
+                                        Mixed Use
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-purpose"
+                                        id="non-residential">
+                                    <label class="form-check-label" for="non-residential">
+                                        Non-Residential
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-purpose"
+                                        id="residential">
+                                    <label class="form-check-label" for="residential">
+                                        Residential
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="building-occupancy" class="form-label d-block">Building Occupancy</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-occupancy"
+                                        id="single-family">
+                                    <label class="form-check-label" for="single-family">
+                                        Single Family
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-occupancy"
+                                        id="2-4family">
+                                    <label class="form-check-label" for="2-4family">
+                                        2 to 4 Family
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-occupancy"
+                                        id="other-residential">
+                                    <label class="form-check-label" for="other-residential">
+                                        Other Residential
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="small-business" class="form-label d-block">Is the insured a Small Business
+                                    with less than 100 Employees?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="small-business"
+                                        id="small-businessYes">
+                                    <label class="form-check-label" for="small-businessYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="small-business"
+                                        id="small-businessNo">
+                                    <label class="form-check-label" for="small-businessNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="building-description" class="form-label">Building Description</label>
+                                <input type="text" class="form-control" name="building-description"
+                                    id="building-description" required>
+                                <small class="text-muted">(Section A, A3 of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="building-underconstruction" class="form-label d-block">Building Under
+                                    Construction</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="building-underconstruction"
+                                        id="building-underconstructionYes">
+                                    <label class="form-check-label" for="building-underconstructionYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="building-underconstruction"
+                                        id="building-underconstructionNo">
+                                    <label class="form-check-label" for="building-underconstructionNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="walled" class="form-label d-block">Walled & Roofed</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="walled" id="walledYes">
+                                    <label class="form-check-label" for="walledYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="walled" id="walledNo">
+                                    <label class="form-check-label" for="walledNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="building-partially" class="form-label d-block">Building partially or
+                                    entirely over water</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-partially"
+                                        id="not-over-water">
+                                    <label class="form-check-label" for="not-over-water">
+                                        Not Over Water
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-partially"
+                                        id="entirely">
+                                    <label class="form-check-label" for="entirely">
+                                        Entirely
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="building-partially"
+                                        id="partially">
+                                    <label class="form-check-label" for="partially">
+                                        Partially
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="mb-4">The NFIP insures additions and extensions attached to and in contact with
+                                the building
+                                by means of a rigid wall,
+                                a solid load-bearing interior wall, a stairway, an elevated walkway, or a roof. At the
+                                insured's option, additions
+                                and extensions connected by any of these methods may be separately insured. Additions
+                                and extensions attached to an
+                                in contact with the building by means of a common interior wall that is not a solid
+                                load-bearing wall are always
+                                considered part of the building and cannot be separately insured.</div>
+                            <div class="col-md-6 mb-4">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="include-coverage" class="form-label">Include Coverage for Additions
+                                            or Extensions</label>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="include-coverage"
+                                                id="building-addition">
+                                            <label class="form-check-label" for="building-addition">
+                                                Building is Addition/Extension
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="include-coverage"
+                                                id="include-addition">
+                                            <label class="form-check-label" for="include-addition">
+                                                Includes Additions/Extensions
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="include-coverage"
+                                                id="none">
+                                            <label class="form-check-label" for="none">
+                                                None
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="include-coverage"
+                                                id="excludes-addition">
+                                            <label class="form-check-label" for="excludes-addition">
+                                                Excludes additions/Extensions
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                            <div class="mb-4">Effective April 1, 2015, a $250 surcharge will be applied to the total
+                                premium charged
+                                for non-primary residence and a $25 surcharge for primary residence status.
+                                Additionally, policies
+                                rated with non-primary pre-FIRM subsidized rates will reflect a rate increase. As part
+                                of the current
+                                flood reform laws, the NFIP now requires verification of primary residence status
+                                through documentation.
+                                For more information, including a list of acceptable documents, please see the NFIP
+                                Important Notice
+                                to Residential Policyholders.</div>
+                            <div class="col-md-12 mb-4">
+                                <label for="%-year" class="form-label d-block">What percentage of the year following the
+                                    policy
+                                    effective date will the insured and/or the insured's spouse live in the
+                                    building?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="%-year" id="50%">
+                                    <label class="form-check-label" for="50%">
+                                        50% or Less
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="%-year" id="51-79%">
+                                    <label class="form-check-label" for="51-79%">
+                                        Between 51-79%
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="%-year" id="80%">
+                                    <label class="form-check-label" for="80%">
+                                        80% or more
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="federalProperty" class="form-label d-block">Is Building Located on Leased
+                                    Federal Property?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="federalProperty"
+                                        id="federalPropertyYes">
+                                    <label class="form-check-label" for="federalPropertyYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="federalProperty"
+                                        id="federalPropertyNo">
+                                    <label class="form-check-label" for="federalPropertyNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="entireBuilding" class="form-label d-block">Is coverage for the entire
+                                    building?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="entireBuilding"
+                                        id="entireBuildingYes">
+                                    <label class="form-check-label" for="entireBuildingYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="entireBuilding"
+                                        id="entireBuildingNo">
+                                    <label class="form-check-label" for="entireBuildingNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="stateOwned" class="form-label d-block">State Owned</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="stateOwned" id="stateOwnedYes">
+                                    <label class="form-check-label" for="stateOwnedYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="stateOwned" id="stateOwnedNo">
+                                    <label class="form-check-label" for="stateOwnedNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="sq-footage" class="form-label">Square Footage (optional)</label>
+                                <input type="text" class="form-control" name="sq-footage" id="sq-footage" required>
+
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseRatingInfo" aria-expanded="false" aria-controls="collapseRatingInfo">
+                    Rating Information
+                </button>
+            </h2>
+            <div id="collapseRatingInfo" class="accordion-collapse collapse" data-bs-parent="#accordionUnderwriting">
+                <div class="accordion-body">
+                    <form id="formRatingInfo" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="EC" class="form-label d-block">Elevation Certificate (EC)</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="EC" id="ECYes">
+                                    <label class="form-check-label" for="ECYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="EC" id="ECNo">
+                                    <label class="form-check-label" for="ECNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-8"></div>
+                            <div class="col-md-3 mb-4">
+                                <label for="ec-date" class="form-label">Elevation Certificate (EC) Date</label>
+                                <input type="text" class="form-control" name="ec-date" id="ec-date" required>
+                                <small class="text-muted">(Section D or F of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="diagram-no" class="form-label">Diagram Number</label>
+                                <input type="text" class="form-control" name="diagram-no" id="diagram-no" required>
+                                <small class="text-muted">(Section A, A7 of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="base-flood-elevation" class="form-label">Base Flood Elevation</label>
+                                <input type="text" class="form-control" name="base-flood-elevation"
+                                    id="base-flood-elevation" required>
+                                <small class="text-muted">(Section B, B9 of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="elevation-datum" class="form-label">Elevation Datum</label>
+                                <input type="text" class="form-control" name="elevation-datum" id="elevation-datum"
+                                    required>
+                                <small class="text-muted">(Section C, C2 of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="lowest-floor-elevation" class="form-label">Lowest Floor Elevation
+                                    (ft.)</label>
+                                <input type="text" class="form-control" name="lowest-floor-elevation"
+                                    id="lowest-floor-elevation" required>
+                                <small class="text-muted">
+                                    (Section C, C2.a of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseGarageInfo" aria-expanded="false" aria-controls="collapseGarageInfo">
+                    Attached Garage Information
+                </button>
+            </h2>
+            <div id="collapseGarageInfo" class="accordion-collapse collapse" data-bs-parent="#accordionUnderwriting">
+                <div class="accordion-body">
+                    <form id="formGarageInfo" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="garageAttached" class="form-label d-block">Garage attached to or part of the
+                                    building</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="garageAttached"
+                                        id="garageAttachedYes">
+                                    <label class="form-check-label" for="garageAttachedYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="garageAttached"
+                                        id="garageAttachedNo">
+                                    <label class="form-check-label" for="garageAttachedNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="sqft-garage-area" class="form-label">Garage Square Foot Area</label>
+                                <input type="text" class="form-control" name="sqft-garage-area" id="sqft-garage-area"
+                                    required>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="sqft-garage-area" class="form-label">Garage Used For</label>
+                                <input type="text" class="form-control" name="sqft-garage-area" id="sqft-garage-area"
+                                    required>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="engineeredFloodOpening" class="form-label d-block">Engineered Flood opening
+                                    in garage walls</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="engineeredFloodOpening"
+                                            id="engineeredFloodOpeningYes">
+                                        <label class="form-check-label" for="engineeredFloodOpeningYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="garageAttached"
+                                            id="garageAttachedNo">
+                                        <label class="form-check-label" for="engineeredFloodOpeningNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+                                <small clas="text-muted">(Section A, A9.d of EC)</small>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="no-of-opening" class="form-label">Number of permanent flood openings in
+                                    attached garage walls within 1.0' above adjacent grade</label>
+                                <input type="text" class="form-control" name="no-of-opening" id="no-of-opening"
+                                    required>
+                                <small class="text-muted">(Section A, A9.b of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="total-net-area" class="form-label">Total net area, in square inches, of
+                                    flood openings in attached garage walls within 1.0' above adjacent grade</label>
+                                <input type="text" class="form-control" name="total-net-area" id="total-net-area"
+                                    required>
+                                <small class="text-muted">(Section A, A9.b of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseBuildingFounation" aria-expanded="false"
+                    aria-controls="collapseBuildingFounation">
+                    Building Foundation / Design Information
+                </button>
+            </h2>
+            <div id="collapseBuildingFounation" class="accordion-collapse collapse"
+                data-bs-parent="#accordionUnderwriting">
+                <div class="accordion-body">
+                    <form id="formBuildingFounation" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="garageAttached" class="form-label d-block">Garage attached to or part of the
+                                    building</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="basement">
+                                    <label class="form-check-label" for="basement">
+                                        Basement
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="enclosure">
+                                    <label class="form-check-label" for="enclosure">
+                                        Enclosure
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="crawlspace">
+                                    <label class="form-check-label" for="crawlspace">
+                                        Crawlspace
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="subgrade-crawlspace">
+                                    <label class="form-check-label" for="subgrade-crawlspace">
+                                        Subgrade Crawlspace
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="enclosure-sq-ft" class="form-label">Enclosure or Crawlspace Square
+                                    Footage</label>
+                                <input type="text" class="form-control" name="enclosure-sq-ft" id="enclosure-sq-ft"
+                                    required>
+                                <small class="text-muted">(Section A, A8.a of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="enclosure-use" class="form-label">Enclosure or Crawlspace Used For</label>
+                                <input type="text" class="form-control" name="enclosure-use" id="enclosure-use"
+                                    required>
+                                <small class="text-muted">(Section A, A8.a of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="foundation-type" class="form-label d-block">Foundation Type</label>
+                                <div class="row">
+                                    <div class="col-md-6 mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="slab">
+                                            <label class="form-check-label" for="slab">
+                                                Slab
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="posts">
+                                            <label class="form-check-label" for="posts">
+                                                Posts
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="columns">
+                                            <label class="form-check-label" for="columns">
+                                                Columns
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="shear-walls">
+                                            <label class="form-check-label" for="shear-walls">
+                                                Concrete Shear Walls
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="piles">
+                                            <label class="form-check-label" for="piles">
+                                                Piles
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="piers">
+                                            <label class="form-check-label" for="piers">
+                                                Piers
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value=""
+                                                id="perimeter-walls">
+                                            <label class="form-check-label" for="perimeter-walls">
+                                                Solid Perimeter Walls
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value=""
+                                                id="wood-shear-walls">
+                                            <label class="form-check-label" for="wood-shear-walls">
+                                                Wood Shear Walls
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-5 mb-4">
+                                <label for="adjacentOrBeneath" class="form-label d-block">Is the attached garage beneath
+                                    or adjacent to the elevated floor?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="adjacentOrBeneath" id="adjacent">
+                                    <label class="form-check-label" for="adjacent">
+                                        Adjacent to the Elevated Floor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="adjacentOrBeneath" id="beneath">
+                                    <label class="form-check-label" for="beneath">
+                                        Beneath the Elevated Floor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="adjacentOrBeneath" id="n/a">
+                                    <label class="form-check-label" for="n/a">
+                                        N/A
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-10 mb-4">
+                                <label for="opening-enclosure" class="form-label">Number of Permanent Openings in the
+                                    enclosure/crawlspace walls within 1.0' above adjacent grade</label>
+                                <input type="text" class="form-control" name="opening-enclosure" id="opening-enclosure"
+                                    required>
+                                <small class="text-muted">(Section A, A8.b of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-10 mb-4">
+                                <label for="net-area-enclosure" class="form-label">Total net area of all Permanent
+                                    Openings
+                                    in the enclosed area/crawlspace walls within 1.0' above adjacent grade</label>
+                                <input type="text" class="form-control" name="net-area-enclosure" id=net-area-enclosure"
+                                    required>
+                                <small class="text-muted">(Section A, A8.c or Section C, C3.i of EC)</small>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-2"></div>
+                            <div class="col-md-6 mb-4">
+                                <label for="enclosureFloodOpening" class="form-label d-block">Engineered Flood Openings
+                                    in Enclosure or Crawlspace Walls</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="enclosureFloodOpening"
+                                            id="enclosureFloodOpeningYes">
+                                        <label class="form-check-label" for="enclosureFloodOpeningYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="enclosureFloodOpening"
+                                            id="enclosureFloodOpeningNo">
+                                        <label class="form-check-label" for="enclosureFloodOpeningNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+                                <small clas="text-muted">(Section A, A8.d of EC)</small>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="machinery" class="form-label d-block">Machinery or Equipment in
+                                    Basement/Enclosure or Crawlspace</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="machinery" id="machineryYes">
+                                        <label class="form-check-label" for="machineryYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="machinery" id="machineryNo">
+                                        <label class="form-check-label" for="machineryNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="containsEquipments" class="form-label d-block">Does the basement or
+                                    enclosure contain a washer, dryer or food freezer?</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="containsEquipments"
+                                            id="containsEquipmentsYes">
+                                        <label class="form-check-label" for="containsEquipmentsYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="containsEquipments"
+                                            id="containsEquipmentsNo">
+                                        <label class="form-check-label" for="containsEquipmentsNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label for="containsEquipments" class="form-label">Number of floors or Building
+                                    Type</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="one-floor"
+                                        name="no-of-floors">
+                                    <label class="form-check-label" for="one-floor">
+                                        One Floor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="two-floor"
+                                        name="no-of-floors">
+                                    <label class="form-check-label" for="two-floor">
+                                        Two Floor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="more-floors"
+                                        name="no-of-floors">
+                                    <label class="form-check-label" for="more-floors">
+                                        Three or More Floors
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="split-level"
+                                        name="no-of-floors">
+                                    <label class="form-check-label" for="split-level">
+                                        Split Level
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseCoverageInfo" aria-expanded="false" aria-controls="collapseCoverageInfo">
+                    Coverage Information
+                </button>
+            </h2>
+            <div id="collapseCoverageInfo" class="accordion-collapse collapse" data-bs-parent="#accordionUnderwriting">
+                <div class="accordion-body">
+                    <form id="formCoverageInfo" class="needs-validation" novalidate>
+                        <div class="row align-items-center">
+                            <div class="col-md-3"></div>
+                            <div class="col-md-6">
+                                <p>For Replacement Cost: If building only coverage or building and contents coverage,
+                                    provide the replacement cost of only
+                                    the building (including the cost of the building foundation). If contents only
+                                    coverage, provide the actual cash value of the contents.</p>
+                                <div>
+                                    <label for="replacement-cost" class="form-label">Replacement Cost</label>
+                                    <input type="text" class="form-control" name="replacement-cost"
+                                        id="replacement-cost" required>
+                                    <div class="invalid-feedback">Please fill out this field</div>
+                                </div>
+                                <div>
+                                    <label for="total-building-coverage" class="form-label">Total Building
+                                        Coverage</label>
+                                    <input type="text" class="form-control" name="total-building-coverage"
+                                        id="total-building-coverage" required>
+                                    <small class="text-muted">(Maximum Building Coverage: $250,000)</small>
+                                    <div class="invalid-feedback">Please fill out this field</div>
+                                </div>
+                                <div>
+                                    <label for="total-contents-coverage" class="form-label">Total Contents
+                                        Coverage</label>
+                                    <input type="text" class="form-control" name="total-contents-coverage"
+                                        id="total-contents-coverage" required>
+                                    <small class="text-muted">(Maximum Contents Coverage: $100,000)</small>
+                                    <div class="invalid-feedback">Please fill out this field</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3"></div>
+                </div>
+                </form>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseContentsInfo" aria-expanded="false" aria-controls="collapseContentsInfo">
+                    Contents Information
+                </button>
+            </h2>
+            <div id="collapseContentsInfo" class="accordion-collapse collapse" data-bs-parent="#accordionUnderwriting">
+                <div class="accordion-body">
+                    <form id="formContentsInfo" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="content-location" class="form-label">Contents Location</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="basmnt/encl"
+                                        name="content-location">
+                                    <label class="form-check-label" for="basmnt/encl">
+                                        Basmnt/Encl/Crawlspc and Above
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="lowest-floor"
+                                        name="content-location">
+                                    <label class="form-check-label" for="lowest-floor">
+                                        Lowest Floor Only Above Ground
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="contentsOnly" class="form-label">Contents Only</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="contentsOnlyYes"
+                                        name="contentsOnly">
+                                    <label class="form-check-label" for="contentsOnlyYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" value="" id="contentsOnlyNo"
+                                        name="contentsOnly">
+                                    <label class="form-check-label" for="contentsOnlyNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

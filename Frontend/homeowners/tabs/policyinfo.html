@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policy Info</title>
+</head>
+<body>
+    <div class="accordion" id="accordionExample">
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGeneral" aria-expanded="true" aria-controls="collapseGeneral">
+       General Policy Info
+      </button>
+    </h2>
+    <div id="collapseGeneral" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+           <div class="mt-4">
+  <form>
+    <div class="row">
+      <!-- Left column -->
+      <div class="col-md-5">
+        <div class="mb-3">
+          <label class="form-label d-block">Credit Check Authorized</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="creditCheck" id="creditYes" value="yes">
+            <label class="form-check-label" for="creditYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="creditCheck" id="creditNo" value="no">
+            <label class="form-check-label" for="creditNo">No</label>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label d-block">Quote as Package</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="quotePackage" id="packageYes" value="yes">
+            <label class="form-check-label" for="packageYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="quotePackage" id="packageNo" value="no">
+            <label class="form-check-label" for="packageNo">No</label>
+          </div>
+        </div>
+
+        <div class="col-md-5 mb-2">
+          <label for="effectiveDate" class="form-label">Effective Date (mm/dd/yyyy)</label>
+          <input type="date" class="form-control" id="effectiveDate" name="quote_request.general_policy_information.policy_expiration_date">
+          <small class="text-muted">(new policy)</small>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div class="col-md-4">
+        <div class="mb-3">
+          <label for="newPolicyTerm" class="form-label">New Policy Term</label>
+          <input type="text" class="form-control" id="newPolicyTerm" name="narrative_additional_information.policy_term_months">
+        </div>
+
+        <div class="mb-3">
+          <label for="priorCarrier" class="form-label">Prior Carrier</label>
+          <input type="text" class="form-control" id="priorCarrier" name="priorCarrier">
+        </div>
+
+        <div class="mb-3">
+          <label for="reasonNoPrior" class="form-label">Reason No Prior</label>
+          <input type="text" class="form-control" id="reasonNoPrior" name="reasonNoPrior">
+        </div>
+      </div>
+    </div>
+  </form>
+</div>
+
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUnderwriting" aria-expanded="false" aria-controls="collapseUnderwriting">
+        Underwriting
+      </button>
+    </h2>
+    <div id="collapseUnderwriting" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       <div class="row">
+     <div class="col-md-5 mt-4">
+        <div class="mb-3">
+          <label class="form-label d-block">Has property insurance been cancelled, declined or non-renewed in the last 5 yrs?</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="insurance " id="insuranceYes" value="yes">
+            <label class="form-check-label" for="insuranceYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="insurance" id="insuranceNo" value="no">
+            <label class="form-check-label" for="insuranceNo">No</label>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label d-block">Is the home under construction?</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="construction information.is the home under construction" id="constructionYes" value="yes">
+            <label class="form-check-label" for="constructionYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="construction information.is the home under construction" id="constructionNo" value="no">
+            <label class="form-check-label" for="constructionNo">No</label>
+          </div>
+        </div>
+        <div class="mb-3">
+          <label class="form-label d-block">Is there a business or daycare on the premises?</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="general policy information.is there a business or daycare on the premises" id="businessYes" value="yes">
+            <label class="form-check-label" for="businessYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="general policy information.is there a business or daycare on the premises" id="businessNo" value="no">
+            <label class="form-check-label" for="businessNo">No</label>
+          </div>
+        </div>
+      
+
+      </div>
+      <div class="col-md-5 mt-4">
+        <div class="mb-3">
+          <label class="form-label d-block">Trampoline</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="construction information.trampoline" id="TrampolineYes" value="yes">
+            <label class="form-check-label" for="TrampolineYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="construction information.trampoline" id="TrampolineNo" value="no">
+            <label class="form-check-label" for="TrampolineNo">No</label>
+          </div>
+        </div>
+        <div class="mb-3">
+          <label class="form-label d-block">Are there dogs on the premises?</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="additional questions.are there dogs on the premises" id="dogsYes" value="yes">
+            <label class="form-check-label" for="dogsYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="additional questions.are there dogs on the premises" id="dogsNo" value="no">
+            <label class="form-check-label" for="dogsNo">No</label>
+          </div>
+        </div>
+        <div class="mb-3">
+                <label class="form-label d-block"># of Employees</label>
+                <input type="text" class="form-control" name="employees">
+        </div>
+      </div>
+      <div class="col-md-4">
+          <div class="mb-3">
+          <label class="form-label d-block">Is there a swimming pool on the premises?</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="construction information.swimming pool" id="swimmingYes" value="yes">
+            <label class="form-check-label" for="swimmingYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="construction information.swimming pool" id="swimmingNo" value="no">
+            <label class="form-check-label" for="swimmingNo">No</label>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+         <label class="form-label d-block">Swimming Pool Type?</label>
+                <input type="text" class="form-control" id="poolType" name="poolType">
+      </div>
+      <div class="col-md-4">
+         <div class="mb-3">
+          <label class="form-label d-block">Is the swimming pool fenced?</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="poolFenced" id="poolFencedYes" value="yes">
+            <label class="form-check-label" for="poolFencedYes">Yes</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="poolFenced" id="poolFencedNo" value="no">
+            <label class="form-check-label" for="poolFencedNo">No</label>
+          </div>
+        </div>
+      </div>
+       </div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFinancial" aria-expanded="false" aria-controls="collapseFinancial">
+        Financial Interests on the Property to be Insured
+      </button>
+    </h2>
+    <div id="collapseFinancial" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+  <form>
+    <div class="row">
+      <!-- Left Column -->
+      <div class="col-md-6">
+        <label class="form-label">Select all that Apply</label>
+
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="firstMortgage" name="firstMortgage">
+          <label class="form-check-label" for="firstMortgage">First mortgagee</label>
+        </div>
+
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="secondMortgage" name="secondMortgage">
+          <label class="form-check-label" for="secondMortgage">Second mortgagee</label>
+        </div>
+
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="thirdMortgage" name="thirdMortgage">
+          <label class="form-check-label" for="thirdMortgage">Third mortgagee</label>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-md-6">
+        <div class="form-check mt-md-4">
+          <input class="form-check-input" type="checkbox" id="cosigner" name="cosigner">
+          <label class="form-check-label" for="cosigner">Cosigner</label>
+        </div>
+
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="equityLine" name="equityLine">
+          <label class="form-check-label" for="equityLine">Equity Line of Credit</label>
+        </div>
+
+        <div class="col-md-4 mt-4">
+          <label for="otherInterests" class="form-label"># of Other Interests</label>
+          <input type="number" class="form-control" id="otherInterests" name="otherInterests">
+        </div>
+      </div>
+    </div>
+  </form>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

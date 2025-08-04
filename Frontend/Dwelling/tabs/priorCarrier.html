@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prior Carrier/Loss History</title>
+</head>
+<body>
+    <div class="accordion" id="accordionExample">
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCarrier" aria-expanded="true" aria-controls="collapseCarrier">
+    Prior Carrier
+      </button>
+    </h2>
+    <div id="collapseCarrier" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+          <form id="formCarrier">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                     <label for="current-insurance" class="form-label">Current Insurance at this Location</label>
+                <input type="text" class="form-control" name="current-insurance" id="current-insurance" required>
+                 <div class="invalid-feedback">Please enter your Current Insurance at this Location</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                     <label for="exp-date" class="form-label">Expiration Date (mm/dd/yyyy)</label>
+                <input type="text" class="form-control" name="exp-date" id="exp-date" required>
+                 <div class="invalid-feedback">Please enter your Expiration Date (mm/dd/yyyy)</div>
+                </div>
+            </div>
+          </form>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLoss" aria-expanded="false" aria-controls="collapseLoss">
+     Loss History
+      </button>
+    </h2>
+    <div id="collapseLoss" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+      <form id="formLoss">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                     <label for="loss-date" class="form-label">Loss Date (mm/dd/yyyy)</label>
+                <input type="text" class="form-control" name="loss-date" id="loss-date" required>
+                 <div class="invalid-feedback">Please enter your Loss Date (mm/dd/yyyy)</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                     <label for="paid-amt" class="form-label">Paid Amount</label>
+                <input type="text" class="form-control" name="paid-amt" id="paid-amt" required>
+                 <div class="invalid-feedback">Please enter your Paid Amount</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                     <label for="loss-desc" class="form-label">Loss Description</label>
+                <input type="text" class="form-control" name="loss-desc" id="loss-desc" required>
+                 <div class="invalid-feedback">Please enter your Loss Description</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                     <label for="location" class="form-label">Location</label>
+                <input type="text" class="form-control" name="location" id="location" required>
+                 <div class="invalid-feedback">Please enter your Location</div>
+                </div>
+            </div>
+          </form>
+      </div>
+    </div>
+  </div>
+</div>
+ 
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umbrella Coverage</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingLimits">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseLimits" aria-expanded="true" aria-controls="collapseLimits">
+                    Limit
+                </button>
+            </h2>
+            <div id="collapseLimits" class="accordion-collapse collapse show" aria-labelledby="headingLimits"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="insuredForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="umbrella-limit" class="form-label">Umbrella Limit</label>
+                                <input type="text" class="form-control" name="umbrella-limit" id="umbrella-limit"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Umbrella Limit</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingVehicle">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseVehicle" aria-expanded="true" aria-controls="collapseVehicle">
+                    Vehicles
+                </button>
+            </h2>
+            <div id="collapseVehicle" class="accordion-collapse collapse" aria-labelledby="headingVehicle"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="vehicleForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-12 mb-4">
+                                <label for="question1" class="form-label">How many Motor vehicles are owned, leased or
+                                    available for regular use (include Motor Homes and Company Owned Auto)?</label>
+                                <input type="text" class="form-control" name="question1" id="question1" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-8 mb-4">
+                                <label for="question2" class="form-label d-block">Any owned motorcycles registered for road use
+                                    and/or subject to financial responsibility laws?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="question2" id="question2Yes">
+                                    <label class="form-check-label" for="question2Yes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="question2" id="question2No">
+                                    <label class="form-check-label" for="question2No">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4"></div>
+                            <div class="col-md-12 mb-4">
+                                <label for="question3" class="form-label">How many owned recreational vehicles including
+                                    snowmobiles, golf carts, ATVs, dirt bikes, etc.?</label>
+                                <input type="text" class="form-control" name="question3" id="question3" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingResidents">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseResidents" aria-expanded="true" aria-controls="collapseResidents">
+                    Residents
+                </button>
+            </h2>
+            <div id="collapseResidents" class="accordion-collapse collapse" aria-labelledby="headingResidents"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="ResidentsForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-12 mb-4">
+                                <label for="no-of-residents" class="form-label">What is the total number of household
+                                    residents?</label>
+                                <input type="text" class="form-control" name="no-of-residents" id="no-of-residents"
+                                    required>
+                                <div class="invalid-feedback">Please enter total number of household residents</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="residents-with-license" class="form-label">Residents with a drivers license
+                                    - under age 21</label>
+                                <input type="text" class="form-control" name="residents-with-license"
+                                    id="residents-with-license" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+
+                            </div>
+
+                            <div class="col-md-12 mb-4">
+                                <label for="license-age-25" class="form-label">Residents with a drivers license - age
+                                    21-25</label>
+                                <input type="text" class="form-control" name="license-age-25" id="license-age-25"
+                                    required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingDwelling">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseDwelling" aria-expanded="true" aria-controls="collapseDwelling">
+                    Dwellings
+                </button>
+            </h2>
+            <div id="collapseDwelling" class="accordion-collapse collapse" aria-labelledby="headingDwelling"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="DwellingForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-12 mb-4">
+                                <label for="total-residences" class="form-label">How many total residences are owned
+                                    and/or occupied on a regular basis?</label>
+                                <input type="text" class="form-control" name="total-residences" id="total-residences"
+                                    required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="rental-properties" class="form-label">How many Rental Dwelling properties
+                                    are owned by the insured?</label>
+                                <input type="text" class="form-control" name="rental-properties" id="rental-properties"
+                                    required>
+                                <div class="invalid-feedback">Please enter this field</div>
+
+                            </div>
+                        </div>
+                </div>
+                </form>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingWatercraft">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseWatercraft" aria-expanded="true" aria-controls="collapseWatercraft">
+                    Watercraft
+                </button>
+            </h2>
+            <div id="collapseWatercraft" class="accordion-collapse collapse" aria-labelledby="headingWatercraft"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="WatercraftForm" class="needs-validation" novalidate>
+                        <div class="row">
+                             <div class="col-md-12 mb-4">
+                                <label for="watercraftOwned" class="form-label d-block">Any Watercraft owned, leased or regularly used that are >49 hp and/or sailboats >25 ft in length?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input  " type="radio" name="watercraftOwned" id="watercraftOwnedYes">
+                                    <label class="form-check-label" for="watercraftOwnedYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="watercraftOwned" id="watercraftOwnedNo">
+                                    <label class="form-check-label" for="watercraftOwnedNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="watercraftQ1" class="form-label">Number of personal watercraft (Jet
+                                    Ski)</label>
+                                <input type="text" class="form-control" name="watercraftQ1" id="watercraftQ1" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="powerboatsInput" class="form-label">
+                                    Number of powerboats (50 hp to 200 hp and less than 32 ft in length)
+                                </label>
+                                <input type="number" class="form-control" id="powerboatsInput" name="powerboats" min="0"
+                                    placeholder="Enter number" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="watercraftQ3" class="form-label">
+                                   Number of powerboats over 200 hp and less than 32 ft in length
+                                </label>
+                                <input type="number" class="form-control" id="watercraftQ3" name="watercraftQ3" min="0"
+                                    placeholder="Enter number" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="watercraftQ4" class="form-label">
+                                  Number of powerboats 50 hp or more and 32-39 ft in length
+                                </label>
+                                <input type="number" class="form-control" id="watercraftQ4" name="watercraftQ4" min="0"
+                                    placeholder="Enter number" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="watercraftQ5" class="form-label">
+                                  Number of sailboats 25 ft to less than 32 ft in length
+                                </label>
+                                <input type="number" class="form-control" id="watercraftQ5" name="watercraftQ5" min="0"
+                                    placeholder="Enter number" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="watercraftQ6" class="form-label">
+                                 Number of sailboats 32-39 ft in length
+                                </label>
+                                <input type="number" class="form-control" id="watercraftQ6" name="watercraftQ6" min="0"
+                                    placeholder="Enter number" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label for="watercraftQ7" class="form-label">
+                                Number of boats over 39 ft and up to 45 ft in length
+                                </label>
+                                <input type="number" class="form-control" id="watercraftQ7" name="watercraftQ7" min="0"
+                                    placeholder="Enter number" required>
+                                <div class="invalid-feedback">Please enter this field</div>
+                            </div>
+                        </div>
+                </div>
+                </form>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingOther">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseOther" aria-expanded="true" aria-controls="collapseOther">
+                    Other Exposures
+                </button>
+            </h2>
+            <div id="collapseOther" class="accordion-collapse collapse" aria-labelledby="headingOther"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="OtherForm" class="needs-validation" novalidate>
+                        <div class="row">
+                             <div class="col-md-12 mb-4">
+                                <label for="isExposure" class="form-label d-block">Is there a home business exposure?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input " type="radio" name="isExposure" id="isExposureYes">
+                                    <label class="form-check-label" for="isExposureYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isExposure" id="isExposureNo">
+                                    <label class="form-check-label" for="isExposureNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                             <div class="col-md-12 mb-4">
+                                <label for="isFarmingExposure" class="form-label d-block">Is there a residential farming exposure?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isFarmingExposure" id="isFarmingExposureYes">
+                                    <label class="form-check-label" for="isFarmingExposureYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isFarmingExposure" id="isFarmingExposureNo">
+                                    <label class="form-check-label" for="isFarmingExposureNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

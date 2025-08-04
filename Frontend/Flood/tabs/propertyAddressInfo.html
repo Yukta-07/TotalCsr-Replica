@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Address Information</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionInsured">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseInsuredInfo" aria-expanded="true" aria-controls="collapseInsuredInfo">
+                    Insured Information
+                </button>
+            </h2>
+            <div id="collapseInsuredInfo" class="accordion-collapse collapse show" data-bs-parent="#accordionInsured">
+                <div class="accordion-body">
+                    <form id="formInsured" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="isInsured" class="form-label d-block">Is the Insured a Business?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isInsured" id="isInsuredYes">
+                                    <label class="form-check-label" for="isInsuredYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isInsured" id="isInsuredNo">
+                                    <label class="form-check-label" for="isInsuredNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please enter your Insured First Name</div>
+                            </div>
+                            <div class="col-md-9"></div>
+                            <div class="col-md-3 mb-4">
+                                <label for="insured-first-name" class="form-label">Insured First Name</label>
+                                <input type="text" class="form-control" name="insured-first-name"
+                                    id="insured-first-name" required>
+                                <div class="invalid-feedback">Please enter your Insured First Name</div>
+                            </div>
+
+                            <div class="col-md-3 mb-4">
+                                <label for="insured-last-name" class="form-label">Insured Last Name</label>
+                                <input type="text" class="form-control" name="insured-last-name" id="insured-last-name"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Insured Last Name</div>
+                            </div>
+
+                            <div class="col-md-3 mb-4">
+                                <label for="insured-first-name-add" class="form-label">Additional Insured First
+                                    Name</label>
+                                <input type="text" class="form-control" name="insured-first-name-add"
+                                    id="insured-first-name-add" required>
+                                <div class="invalid-feedback">Please enter your Additional Insured First Name</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="insured-last-name-add" class="form-label">Additional Insured Last
+                                    Name</label>
+                                <input type="text" class="form-control" name="insured-last-name-add"
+                                    id="insured-last-name-add" required>
+                                <div class="invalid-feedback">Please enter your Additional Insured Last Name</div>
+                            </div>
+
+                            <div class="col-md-4 mb-4">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" name="email" id="email" required>
+                                <div class="invalid-feedback">Please enter your Email Address</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="tele-no" class="form-label">
+                                    Telephone Number</label>
+                                <input type="text" class="form-control" name="tele-no" id="tele-no" required>
+                                <div class="invalid-feedback">Please enter your
+                                    Telephone Number</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsePropertyAddress" aria-expanded="false"
+                    aria-controls="collapsePropertyAddress">
+                    Property Address
+                </button>
+            </h2>
+            <div id="collapsePropertyAddress" class="accordion-collapse collapse" data-bs-parent="#accordionInsured">
+                <div class="accordion-body">
+                    <form id="formPropertyAddress" class="needs-validation" novalidate>
+                        <div class="row">
+
+                            <div class="col-md-3 mb-4">
+                                <label for="property-street-address" class="form-label">Property Street Address</label>
+                                <input type="text" class="form-control" name="property-street-address"
+                                    id="property-street-address" required>
+                                <div class="invalid-feedback">Please enter your Property Street Address</div>
+                            </div>
+
+                            <div class="col-md-3 mb-4">
+                                <label for="descriptive" class="form-label">Descriptive</label>
+                                <input type="text" class="form-control" name="descriptive" id="descriptive" required>
+                                <small class="text-muted">(Section A, A3 of EC)</small>
+                                <div class="invalid-feedback">Please enter Descriptive</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="property-city" class="form-label">Property City</label>
+                                <input type="text" class="form-control" name="property-city" id="property-city"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Property City</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <div class="row">
+                                    <div class="col-md-6 mb-4">
+                                        <label for="property-state" class="form-label">Property State</label>
+                                        <input type="text" class="form-control" name="property-state"
+                                            id="property-state" required>
+                                        <div class="invalid-feedback">Please enter your Property State</div>
+                                    </div>
+                                    <div class="col-md-6 mb-4">
+                                        <label for="property-zip" class="form-label">
+                                            Property Zip</label>
+                                        <input type="text" class="form-control" name="property-zip" id="property-zip"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your Property Zip</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseMailing" aria-expanded="false" aria-controls="collapseMailing">
+                    Mailing Address
+                </button>
+            </h2>
+            <div id="collapseMailing" class="accordion-collapse collapse" data-bs-parent="#accordionInsured">
+                <div class="accordion-body">
+                    <form id="formMailingAddress" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="isMailingAdd" class="form-label d-block">Mailing Address Same as Property
+                                    Address?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isMailingAdd"
+                                        id="isMailingAddYes">
+                                    <label class="form-check-label" for="isMailingAddYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="isMailingAdd"
+                                        id="isMailingAddNo">
+                                    <label class="form-check-label" for="isMailingAddNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+                            <div class="col-md-8"></div>
+                            <div class="col-md-4 mb-4">
+                                <label for="insured-first-name" class="form-label">If answered 'No', complete the
+                                    following:</label>
+                            </div>
+                            <div class="col-md-8"></div>
+                            <div class="col-md-3 mb-4">
+                                <label for="street-address" class="form-label">Street Address</label>
+                                <input type="text" class="form-control" name="street-address" id="street-address"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Street Address</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="city" class="form-label">City</label>
+                                <input type="text" class="form-control" name="city" id="city" required>
+                                <div class="invalid-feedback">Please enter your City</div>
+                            </div>
+                            <di class="col-md-3 mb-4">
+                                <div class="row">
+                                    <div class="col-md-6 mb-4">
+                                        <label for="state" class="form-label">State</label>
+                                        <input type="text" class="form-control" name="state" id="state" required>
+                                        <div class="invalid-feedback">Please enter your State</div>
+                                    </div>
+                                    <div class="col-md-6 mb-4">
+                                        <label for="zip" class="form-label">
+                                            Property Zip</label>
+                                        <input type="text" class="form-control" name="property-zip" id="property-zip"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your Zip</div>
+                                    </div>
+                                </div>
+                        </div>
+                </div>
+                </form>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseFlood" aria-expanded="false" aria-controls="collapseFlood">
+                    Flood Zone
+                </button>
+            </h2>
+            <div id="collapseFlood" class="accordion-collapse collapse" data-bs-parent="#accordionInsured">
+                <div class="accordion-body">
+                    <form id="formFlood" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="multiple-structures" class="form-label d-block">Are there multiple
+                                    structures on the property?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="multiple-structures"
+                                        id="multiple-structuresYes">
+                                    <label class="form-check-label" for="multiple-structuresYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="multiple-structures"
+                                        id="multiple-structuresNo">
+                                    <label class="form-check-label" for="multiple-structuresNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please select any one.</div>
+                            </div>
+
+                            <div class="col-md-4 mb-4">
+                                <label for="structure-detail" class="form-label">Please provide details on which
+                                    structure you want to insure</label>
+                                <input type="text" class="form-control" name="structure-detail" id="structure-detail"
+                                    required>
+                                <div class="invalid-feedback">Please fill out this field</div>
+                            </div>
+                            <div class="col-md-4"></div>
+                            <div class="col-md-3 mb-4">
+                                <label for="flood-community" class="form-label">Flood Community (#######,
+                                    county)</label>
+                                <input type="text" class="form-control" name="flood-community" id="flood-community"
+                                    required>
+                                <small class="text-muted">(Section II, A2 and A4 of SFHDF)</small>
+                                <div class="invalid-feedback">Please enter Flood Community</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="map-panel-date" class="form-label">NFIP/FIRM Map Panel Date
+                                    (mm/dd/yyyy)</label>
+                                <input type="text" class="form-control" name="map-panel-date" id="map-panel-date"
+                                    required>
+                                <small class="text-muted">(Section II, B2 of SFHDF)</small>
+                                <div class="invalid-feedback">Please enter NFIP/FIRM Map Panel Date (mm/dd/yyyy)</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="flood-zone" class="form-label">Flood Zone</label>
+                                <input type="text" class="form-control" name="flood-zone" id="flood-zone" required>
+                                <div class="invalid-feedback">Please enter Flood Zone</div>
+                            </div>
+                            <div class="col-md-2 mb-4">
+                                <label for="zone" class="form-label d-block">CBRA Zone</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="zone" id="zoneYes">
+                                        <label class="form-check-label" for="zoneYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="zone" id="zoneNo">
+                                        <label class="form-check-label" for="zoneNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="invalid-feedback">Please enter your CBRA Zone</div>
+                                <small class="text-muted">(Section II, C3 of SFHDF)</small>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="map-panel-date" class="form-label">Base Flood Elevation</label>
+                                <input type="text" class="form-control" name="map-panel-date" id="map-panel-date"
+                                    required>
+                                <small class="text-muted">(Section B, B5 of EC)</small>
+                                <div class="invalid-feedback">Please enter Base Flood Elevation</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="elevation" class="form-label d-block">Elevation Datum</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="elevation" id="elevationYes">
+                                        <label class="form-check-label" for="elevationYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="elevation" id="elevationNo">
+                                        <label class="form-check-label" for="elevationNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="invalid-feedback">Please enter Elevation Datum</div>
+                                <small class="text-muted">(Section B, B11 of EC)</small>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="sfhaFlood" class="form-label d-block">Flood SFHA</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="sfhaFlood" id="sfhaFloodYes">
+                                    <label class="form-check-label" for="sfhaFloodYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="sfhaFlood" id="sfhaFloodNo">
+                                    <label class="form-check-label" for="sfhaFloodNo">
+                                        No
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please enter Flood SFHA</div>
+
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="map-panel" class="form-label">Map Panel (everything after the
+                                    hyphen)</label>
+                                <input type="text" class="form-control" name="map-panel" id="map-panel" required>
+                                <small class="text-muted">(Section II, B1 of SFHDF)</small>
+                                <div class="invalid-feedback">Please enter Map Panel </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="map-panel-suffix" class="form-label">Map Panel Suffix</label>
+                                <input type="text" class="form-control" name="map-panel-suffix" id="map-panel-suffix"
+                                    required>
+                                <small class="text-muted">(Section B, B5 of EC)</small>
+                                <div class="invalid-feedback">Please enter Map Panel Suffix</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="index-date" class="form-label">FIRM/NFIP Index Date (mm/dd/yyyy)</label>
+                                <input type="text" class="form-control" name="index-date" id="index-date" required>
+                                <small class="text-muted">(Section B, B6 of EC)</small>
+                                <div class="invalid-feedback">Please enter FIRM/NFIP Index Date (mm/dd/yyyy)</div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="refId" class="form-label">Zone Request Reference ID</label>
+                                <input type="text" class="form-control" name="refId" id="refId" required>
+                                <small class="text-muted">(Section I, 4. of SFHDF)</small>
+                                <div class="invalid-feedback">Please enter Zone Request Reference ID</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

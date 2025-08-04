@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header" id="headingPropertyInfo">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsePropertyInfo" aria-expanded="true" aria-controls="collapsePropertyInfo">
+                    Property Info
+                </button>
+            </h2>
+            <div id="collapsePropertyInfo" class="accordion-collapse collapse show"
+                aria-labelledby="headingPropertyInfo" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="insuredForm" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="family-units" class="form-label">Number of Family Units</label>
+                                <input type="text" class="form-control" name="family-units" id="family-units" required>
+                                <div class="invalid-feedback">Please enter Number of Family Units</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="year-built" class="form-label">
+                                            Year Built</label>
+                                        <input type="text" class="form-control" name="year-built" id="year-built"
+                                            required>
+                                        <div class="invalid-feedback">Please enter Year Built
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="living-area" class="form-label">
+                                            Living Area (sq.ft.)</label>
+                                        <input type="text" class="form-control" name="living-area" id="living-area"
+                                            required>
+                                        <div class="invalid-feedback">Please enter your
+                                            Living Area (sq.ft.)</div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="levels" class="form-label">
+
+                                    Number of Levels (incl. basement/garage)</label>
+                                <input type="text" class="form-control" name="levels" id="levels" required>
+                                <div class="invalid-feedback">Please enter your
+
+                                    Number of Levels (incl. basement/garage)</div>
+                            </div>
+                            <div class="col-md-2"></div>
+                            <div class="col-md-3 mb-4">
+                                <label for="Foundation" class="form-label">Foundation</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="foundation" id="basement">
+                                    <label class="form-check-label" for="basement">
+                                        Basement
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="foundation" id="crawl-space">
+                                    <label class="form-check-label" for="crawl-space">
+                                        Crawl space w/closed concrete perimeter
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="foundation"
+                                        id="wooden-perimeter">
+                                    <label class="form-check-label" for="wooden-perimeter">
+                                        Crawl space w/wooden perimeter
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="foundation" id="post-pier">
+                                    <label class="form-check-label" for="post-pier">
+                                        Post and Pier
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="foundation" id="slab">
+                                    <label class="form-check-label" for="slab">
+                                        Slab
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="foundation" id="stilts">
+                                    <label class="form-check-label" for="stilts">
+                                        Stilts
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="unit-type" class="form-label">Unit Type</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="unit-type" id="center-unit">
+                                    <label class="form-check-label" for="center-unit">
+                                        Condominium - Center Unit
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="unit-type" id="end-unit">
+                                    <label class="form-check-label" for="end-unit">
+                                        Condominium - End Unit
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="unit-type" id="standalone">
+                                    <label class="form-check-label" for="standalone">
+                                        Condominium -Standalone
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="unit-type" id="residential">
+                                    <label class="form-check-label" for="residential">
+                                        Residential
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="unit-type" id="townhouse-end">
+                                    <label class="form-check-label" for="townhouse-end">
+                                        Townhouse - End Unit
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="unit-type" id="townhouse-center">
+                                    <label class="form-check-label" for="townhouse-center">
+                                        Townhouse - Center Unit
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="construction" class="form-label">Construction</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="adobe">
+                                    <label class="form-check-label" for="adobe">
+                                      Adobe
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="log">
+                                    <label class="form-check-label" for="log">
+                                      Log
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="masonry">
+                                    <label class="form-check-label" for="masonry">
+                                        Masonry
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="metalFrame">
+                                    <label class="form-check-label" for="metalFrame">
+                                        Metal/Steel Frame
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="mobile-home">
+                                    <label class="form-check-label" for="mobile-home">
+                                       Mobile Home
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="modular-home">
+                                    <label class="form-check-label" for="modular-home">
+                                      Modular Home
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="prefabricatedHome">
+                                    <label class="form-check-label" for="prefabricatedHome">
+                                     Pre-fabricated Home
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="construction" id="wood-frame">
+                                    <label class="form-check-label" for="wood-frame">
+                                     Wood Frame
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3"></div>
+                            <div class="col-md-3 mb-4">
+                                <label for="garage-type" class="form-label">Garage Type</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="attached">
+                                    <label class="form-check-label" for="attached">
+                                    Attached
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="basement">
+                                    <label class="form-check-label" for="basement">
+                                     Basement
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="built-in">
+                                    <label class="form-check-label" for="built-in">
+                                      Built In
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="carport">
+                                    <label class="form-check-label" for="carport">
+                                      Carport
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="detached">
+                                    <label class="form-check-label" for="detached">
+                                      Detached
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="subterranean">
+                                    <label class="form-check-label" for="subterranean">
+                                    Subterranean
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="parking">
+                                    <label class="form-check-label" for="parking">
+                                   Tuck Under Parking
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-type" id="none">
+                                    <label class="form-check-label" for="none">
+                                    None
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="garage-size" class="form-label">Garage Size</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-size" id="not-applicable">
+                                    <label class="form-check-label" for="not-applicable">
+                                   Not Applicable
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-size" id="1-Car">
+                                    <label class="form-check-label" for="1-Car">
+                                    1 Car
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-size" id="2-cars">
+                                    <label class="form-check-label" for="2-cars">
+                                     2 Cars
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="garage-size" id="more-cars">
+                                    <label class="form-check-label" for="more-cars">
+                                     3 or More Cars
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="slope" class="form-label">Slope (Degrees)</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="slope" id="flat">
+                                    <label class="form-check-label" for="flat">
+                                 Flat (0)
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="slope" id="minimal">
+                                    <label class="form-check-label" for="minimal">
+                                    Minimal (1-15)
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="slope" id="gentle">
+                                    <label class="form-check-label" for="gentle">
+                                     Gentle (16-20)
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="slope" id="moderate">
+                                    <label class="form-check-label" for="moderate">
+                                   Moderate (21-30)
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="slope" id="steep">
+                                    <label class="form-check-label" for="steep">
+                                 Steep (31-45)
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="slope" id="very-steep">
+                                    <label class="form-check-label" for="very-steep">
+                                  Very Steep (>45)
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+          <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHOPolicy" aria-expanded="false" aria-controls="collapseHOPolicy">
+   Current HO Policy Info
+      </button>
+    </h2>
+    <div id="collapseHOPolicy" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+      <form id="insuredForm" class="needs-validation" novalidate>
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                   <label for="current-HO" class="form-label">Current HO Insurance Carrier</label>
+                                <input type="text" class="form-control" name="current-HO" id="current-HO" required>
+                                <div class="invalid-feedback">Please enter Current HO Insurance Carrier</div>
+            </div>
+            <div class="col-md-9 mb-4">
+                   <label for="current-HO-coverage" class="form-label">Current HO Insurance Policy Coverage A Limit or Property Replacement Cost Estimate</label>
+                                <input type="text" class="form-control" name="current-HO-coverage" id="current-HO-coverage" required>
+                                <div class="invalid-feedback">Please enter Current HO Insurance Coverage</div>
+            </div>
+            <div class="col-md-3 mb-4">
+                   <label for="current-HO-no" class="form-label">Current HO Policy Number</label>
+                                <input type="text" class="form-control" name="current-HO-no" id="current-HO-no" required>
+                                <div class="invalid-feedback">Please enter Current HO Policy Number</div>
+            </div>
+            <div class="col-md-6 mb-4">
+                   <label for="current-HO-no" class="form-label">Choose which option will be used to calculate the Earthquake Single Limit:</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="earthquake-unit" id="homeowners-limit">
+                                    <label class="form-check-label" for="homeowners-limit">
+                                        Homeowners Coverage A Limit
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="earthquake-unit" id="cost-est">
+                                    <label class="form-check-label" for="cost-est">
+                                       Replacement Cost Estimate
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please choose any one.</div>
+            </div>
+            <div class="col-md-3 mb-4">
+
+            </div>
+             <div class="col-md-3 mb-4">
+                   <label for="current-HO-yr" class="form-label">Current HO Policy Effective Year</label>
+                                <input type="text" class="form-control" name="current-HO-yr" id="current-HO-yr" required>
+                                <div class="invalid-feedback">Please enter Current HO Policy Effective Year</div>
+            </div>
+        </div>
+      </form>
+      </div>
+    </div>
+  </div>
+    </div>
+
+</body>
+
+</html>

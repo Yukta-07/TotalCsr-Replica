@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addresses</title>
+</head>
+<body>
+    <div class="accordion" id="accordionExample">
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAddress" aria-expanded="true" aria-controls="collapseAddress">
+       Dwelling Address
+      </button>
+    </h2>
+    <div id="collapseAddress" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <form id="formAddress" class="needs-validation" novalidate>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                      <label for="street-no" class="form-label">Street Number</label>
+                <input type="text" class="form-control" name="street-no" id="street-no" required>
+                 <div class="invalid-feedback">Please enter your Street Number</div>
+                </div>
+                <div class="col-md-4 mb-4">
+                      <label for="street-name" class="form-label">Street Name</label>
+                <input type="text" class="form-control" name="street-name" id="street-name" required>
+                 <div class="invalid-feedback">Please enter your Street Name</div>
+                </div>
+                <div class="col-md-4 mb-4">
+                      <label for="Apt/Unit" class="form-label">Apt/Unit</label>
+                <input type="text" class="form-control" name="Apt/Unit" id="Apt/Unit" required>
+                 <div class="invalid-feedback">Please enter your Apt/Unit</div>
+                </div>
+                <div class="col-md-4 mb-4">
+                      <label for="city" class="form-label">City</label>
+                <input type="text" class="form-control" name="city" id="city" required>
+                 <div class="invalid-feedback">Please enter your City</div>
+                </div>
+                <div class="col-md-4 mb-4">
+                      <label for="state" class="form-label">State</label>
+                <input type="text" class="form-control" name="state" id="state" required>
+                 <div class="invalid-feedback">Please enter your State</div>
+                </div>
+                <div class="col-md-4 mb-4">
+                      <label for="zip" class="form-label">Zip/Postal Code</label>
+                <input type="text" class="form-control" name="zip" id="zip" required>
+                 <div class="invalid-feedback">Please enter your Zip/Postal Code</div>
+                </div>
+                </div>
+                </form>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2 rounded">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMailing" aria-expanded="false" aria-controls="collapseMailing">
+        Mailing Address (if different than above)
+      </button>
+    </h2>
+    <div id="collapseMailing" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+              <form id="formAddress" class="needs-validation" novalidate>
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                      <label for="PO-box" class="form-label">PO Box #</label>
+                <input type="text" class="form-control" name="PO-box" id="PO-box" required>
+                 <div class="invalid-feedback">Please enter your PO Box #</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                      <label for="street-no" class="form-label">Street Number:</label>
+                <input type="text" class="form-control" name="street-no" id="street-no" required>
+                 <div class="invalid-feedback">Please enter your Street Number:</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                      <label for="street-name" class="form-label">Street Name:</label>
+                <input type="text" class="form-control" name="street-name" id="street-name" required>
+                 <div class="invalid-feedback">Please enter your Street Name:</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                      <label for="Apt/Unit" class="form-label">Apt/Unit</label>
+                <input type="text" class="form-control" name="Apt/Unit" id="Apt/Unit" required>
+                 <div class="invalid-feedback">Please enter your Apt/Unit</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                      <label for="city" class="form-label">City</label>
+                <input type="text" class="form-control" name="city" id="city" required>
+                 <div class="invalid-feedback">Please enter your City</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                      <label for="state" class="form-label">State</label>
+                <input type="text" class="form-control" name="state" id="state" required>
+                 <div class="invalid-feedback">Please enter your State</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                      <label for="zip" class="form-label">Zip/Postal Code</label>
+                <input type="text" class="form-control" name="zip" id="zip" required>
+                 <div class="invalid-feedback">Please enter your Zip/Postal Code</div>
+                </div>
+                <div class="col-md-3 mb-4">
+                      <label for="time" class="form-label">Time at Address</label>
+                <input type="text" class="form-control" name="time" id="time" required>
+                 <div class="invalid-feedback">Please enter your Time at Address</div>
+                </div>
+                </div>
+                </form>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

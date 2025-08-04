@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rating</title>
+</head>
+
+<body>
+    <h4 class="mb-1 fw-bold">General Information</h4>
+    <hr>
+    <form id="formRating" class="needs-validation" novalidate>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label for="rating" class="form-label">Rating State:</label>
+                <input type="text" class="form-control" id="rating" name="quote_request.contact_information.state" required>
+                <div class="invalid-feedback">Please enter your rating state.</div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label for="formType" class="form-label">Form Type:</label>
+                <input type="text" class="form-control" id="formType" name="formType" required>
+                <small class="text-muted">(enter the correct "HO#")</small>
+                <div class="invalid-feedback">Please enter your form type</div>
+            </div>
+            <div class="col-md-12 mb-3">
+                <label for="description" class="form-label">Description</label>
+                <input type="text" class="form-control" id="description" name="description" required>
+                <div class="invalid-feedback">Please enter your form type</div>
+            </div>
+        </div>
+    </form>
+    <h4 class="mb-1 fw-bold">Carriers for Rating Home</h4>
+    <hr>
+    <div class="mb-3">
+        <p class="mb-3">- Select the carriers which this applicant will be submitted to for rating. Deselect any that
+            are not appropriate for this applicant.</p>
+        <p class="mb-3">- This applicant's home profile will have the carriers selected here saved for future use.</p>
+        <p class="mb-3">- These carriers will be pre-selected on the submission page.</p>
+        <p class="mb-3">- Carrier specific questions will be added based on the rating state indicated above.</p>
+        <p class="mb-3">- Deselect all carriers here to remove all carrier specific questions.</p>
+    </div>
+    <div>
+        <div class="mt-4">Select all Carriers that Apply</div>
+        <div class="m-2">
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" value="" id="Journeyer" name="Journeyer">
+                <label class="form-check-label" for="Journeyer">
+                    Journeyer's 
+                </label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" value="" id="safetyCompany" name="safetyCompany">
+                <label class="form-check-label" for="safetyCompany">
+                    Safety Company
+                </label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" value="" id="freedomSingular" name="freedomSingular">
+                <label class="form-check-label" for="freedomSingular">
+                   Freedom Singular
+                </label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" value="" id="birdclawInsurance" name="birdclawInsurance"> 
+                <label class="form-check-label" for="birdclawInsurance">
+                    Birdclaw Insurance
+                </label>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

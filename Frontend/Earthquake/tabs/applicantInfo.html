@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Information</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseApplicant" aria-expanded="true" aria-controls="collapseApplicant">
+                    Applicant
+                </button>
+            </h2>
+            <div id="collapseApplicant" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formApplicant" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="first-name" class="form-label">First Name</label>
+                                <input type="text" class="form-control" name="first-name" id="first-name" required>
+                                <div class="invalid-feedback">Please enter your First Name</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="middle-name" class="form-label">Middle Name</label>
+                                <input type="text" class="form-control" name="middle-name" id="middle-name" required>
+                                <div class="invalid-feedback">Please enter your Middle Name</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="last-name" class="form-label">Last Name</label>
+                                <input type="text" class="form-control" name="last-name" id="last-name" required>
+                                <div class="invalid-feedback">Please enter your Last Name</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="suffix" class="form-label">Suffix</label>
+                                <input type="text" class="form-control" name="suffix" id="suffix" required>
+                                <div class="invalid-feedback">Please enter your Suffix</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="dob" class="form-label">Date of Birth (mm/dd/yyyy)</label>
+                                <input type="text" class="form-control" name="dob" id="dob" required>
+                                <div class="invalid-feedback">Please enter your Date of Birth (mm/dd/yyyy)</div>
+                            </div>
+
+
+                            <div class="col-md-3 mb-4">
+                                <label for="ssn" class="form-label">SSN</label>
+                                <input type="text" class="form-control" name="ssn" id="ssn" required>
+                                <div class="invalid-feedback">Please enter your SSN</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="Occupation" class="form-label">Occupation</label>
+                                <input type="text" class="form-control" name="Occupation" id="Occupation" required>
+                                <div class="invalid-feedback">Please enter your Occupation</div>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="row">
+                        <div class="col-md-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseCo-Applicant" aria-expanded="false" aria-controls="collapseCo-Applicant">
+                    Co-Applicant
+                </button>
+            </h2>
+            <div id="collapseCo-Applicant" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formCoApplicant" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="co-first-name" class="form-label">First Name</label>
+                                <input type="text" class="form-control" name="co-first-name" id="co-first-name"
+                                    required>
+                                <div class="invalid-feedback">Please enter your First Name</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="co-middle-name" class="form-label">Middle Initial</label>
+                                <input type="text" class="form-control" name="co-middle-name" id="co-middle-name"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Middle Initial</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="co-last-name" class="form-label">Last Name</label>
+                                <input type="text" class="form-control" name="co-last-name" id="co-last-name" required>
+                                <div class="invalid-feedback">Please enter your Last Name</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="co-suffix" class="form-label">Suffix</label>
+                                <input type="text" class="form-control" name="co-suffix" id="co-suffix" required>
+                                <div class="invalid-feedback">Please enter your Suffix</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="co-dob" class="form-label">Date of Birth (mm/dd/yyyy)</label>
+                                <input type="text" class="form-control" name="co-dob" id="co-dob" required>
+                                <div class="invalid-feedback">Please enter your Date of Birth (mm/dd/yyyy)</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="co-ssn" class="form-label">SSN</label>
+                                <input type="text" class="form-control" name="co-ssn" id="co-ssn" required>
+                                <div class="invalid-feedback">Please enter your SSN</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseAddress" aria-expanded="false" aria-controls="collapseAddress">
+                    Mailing Address
+                </button>
+            </h2>
+            <div id="collapseAddress" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formAddress" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-5 mb-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="mailing-address">
+                                    <label class="form-check-label" for="mailing-address">
+                                       Is Mailing Address an International Address?
+                                    </label>
+                                </div>
+                                <div class="invalid-feedback">Please enter your Mailing Address an International Address</div>
+                            </div>
+                            <div class="col-md-7 mb-4"></div>
+                            <div class="col-md-5 mb-4">
+                                <label for="street" class="form-label">Street:</label>
+                                <input type="text" class="form-control" name="street" id="street"
+                                    required>
+                                <div class="invalid-feedback">Please enter your Street</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="city" class="form-label">City:</label>
+                                <input type="text" class="form-control" name="city" id="city" required>
+                                <div class="invalid-feedback">Please enter your City</div>
+                            </div>
+                            <div class="col-md-2 mb-4">
+                                <label for="state" class="form-label">State:</label>
+                                <input type="text" class="form-control" name="state" id="state" required>
+                                <div class="invalid-feedback">Please enter your State</div>
+                            </div>
+                            <div class="col-md-2 mb-4">
+                                <label for="zip" class="form-label">Zip:</label>
+                                <input type="text" class="form-control" name="zip" id="zip" required>
+                                <div class="invalid-feedback">Please enter your Zip</div>
+                            </div>
+                           
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseContact" aria-expanded="false" aria-controls="collapseContact">
+                   Contact Info
+                </button>
+            </h2>
+            <div id="collapseContact" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formAddress" class="needs-validation" novalidate>
+                         <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="primary-phone" class="form-label">Primary Phone</label>
+                                <input type="text" class="form-control" name="primary-phone" id="primary-phone" required>
+                                <div class="invalid-feedback">Please enter your Primary Phone</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="secondary-phone" class="form-label">Secondary Phone</label>
+                                <input type="text" class="form-control" name="secondary-phone" id="secondary-phone" required>
+                                <div class="invalid-feedback">Please enter your Secondary Phone</div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="text" class="form-control" name="email" id="email" required>
+                                <div class="invalid-feedback">Please enter your CityEmail Address</div>
+                            </div>
+                            </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

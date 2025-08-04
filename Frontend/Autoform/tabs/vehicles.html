@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body class="p-4">
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseDetails" aria-expanded="true" aria-controls="collapseDetails">
+                    Details
+                </button>
+            </h2>
+            <div id="collapseDetails" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="container p-4">
+                        <div class="row mb-4">
+                            <div class="col-md-3">
+                                <label class="form-label" for="vehicles"># of Vehicles</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #1</h4>
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #2 (if applicable)</h4>
+                            </div>
+
+                            <form>
+                                <div class="row">
+                                    <div class="col-md-4 mb-4">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="select-1">
+                                            <label class="form-check-label" for="select-1">
+                                                Select Using Vin
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="select-2">
+                                            <label class="form-check-label" for="select-2">
+                                                Select Using Vin
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <!-- VIN -->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">VIN#</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="vin-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="vin-2">
+                                    </div>
+                                    <!-- Year-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Year</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="yr-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="yr-2">
+                                    </div>
+                                    <!-- Make-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Make</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="make-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="make-2">
+                                    </div>
+                                    <!-- Model-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Model</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="model-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="model-2">
+                                    </div>
+                                    <!-- Sub-Model-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Sub-Model</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="sub-model-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="sub-model-2">
+                                    </div>
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseFeatures" aria-expanded="false" aria-controls="collapseFeatures">
+                    Features
+                </button>
+            </h2>
+            <div id="collapseFeatures" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="container p-4">
+                        <div class="row mb-4">
+                            <div class="col-md-3">
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #1</h4>
+                            </div>
+                            <div class="col text-center">
+                                <h4>Vehicle #2 (if applicable)</h4>
+                            </div>
+
+                            <form>
+                                <div class="row mt-4">
+                                           <!-- Antitheft-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Anti-Theft</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="theft1" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="theft1" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="theft2" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="theft2" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                    <!-- Passive Restraints (type) -->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Passive Restraints (type)</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="passive-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="passive-2">
+                                    </div>
+                                           <!-- Anti-Lock Brakes-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Anti-Lock Brakes</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="brakes1" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="brakes1" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="brakes2" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="brakes2" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                                      <!-- Daytime Running Lights-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Daytime Running Lights</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="daytime1" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="daytime1" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="daytime2" value="yes">
+                                            <label class="form-check-label">Yes</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="daytime2" value="no">
+                                            <label class="form-check-label">No</label>
+                                        </div>
+                                    </div>
+                                    <!-- Cost New Value-->
+                                    <div class="col-md-4 mb-4">
+                                        <label class="form-label">Cost New Value</label>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="newvalue-1">
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <input type="text" class="form-control" name="newvalue-2">
+                                    </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

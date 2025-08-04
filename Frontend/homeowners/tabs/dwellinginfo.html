@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwelling Info</title>
+</head>
+<body>
+    <h3>
+        Rating Info
+    </h3>
+    <hr />
+    <div class="row">
+        <div class="col-md-3">
+            <label for="protection" class="form-label">Protection Class</label>
+            <input type="text" class="form-control" id="protection" required>
+        </div>
+        <div class="col-md-3">
+            <label class="form-label d-block">Inside City Limits</label>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="dwelling details.limits" id="limitsYes" value="yes">
+                <label class="form-check-label" for="limitsYes">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="dwelling details.limits" id="limitsNo" value="no">
+                <label class="form-check-label" for="limitsNo">No</label>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <label for="Hydrant" class="form-label">Feet From Hydrant</label>
+            <input type="text" class="form-control" id="Hydrant" name="Hydrant" required>
+        </div>
+        <div class="col-md-3">
+            <label for="Distance" class="form-label">Distance From Fire Station (miles)</label>
+            <input type="text" class="form-control" id="Distance" name="Distance" required>
+        </div>
+        <div class="col-md-3 mt-4 ">
+            <label class="form-label d-block">Within Fire District</label>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="district" id="districtYes" value="yes">
+                <label class="form-check-label" for="districtYes">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="district" id="districtNo" value="no">
+                <label class="form-check-label" for="districtNo">No</label>
+            </div>
+        </div>
+       <div class="col-md-3 mt-4">
+  <div class="row">
+    <div class="col-md-2">
+      <label class="form-label d-block">Exterior Walls</label>
+    </div>
+    <div class="col-md-10">
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="exteriorWalls" id="Frame" value="Frame">
+        <label class="form-check-label" for="Frame">Frame</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="exteriorWalls" id="joisted" value="Joisted Masonry">
+        <label class="form-check-label" for="joisted">Joisted Masonry</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="exteriorWalls" id="NonCombustible" value="Non-Combustible">
+        <label class="form-check-label" for="NonCombustible">Non-Combustible</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="exteriorWalls" id="Masonry" value="Masonry Non-Combustible">
+        <label class="form-check-label" for="Masonry">Masonry Non-Combustible</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="exteriorWalls" id="modifiedResistive" value="Modified Fire Resistive">
+        <label class="form-check-label" for="modifiedResistive">Modified Fire Resistive</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="exteriorWalls" id="Resistive" value="Fire Resistive">
+        <label class="form-check-label" for="Resistive">Fire Resistive</label>
+      </div>
+    </div>
+  </div>
+</div>
+
+        <div class="col-md-3 mt-4">
+            <div class="row">
+                <div class="col-md-2">
+                    <label class="form-label d-block">Roof Type</label>
+                </div>
+                <div class="col-md-10">
+                    <div class="form-check ">
+                        <input class="form-check-input" type="radio" name="roof-type" value="Metal">
+                        <label class="form-check-label" for="Metal">Metal</label>
+                    </div>
+                    <div class="form-check ">
+                        <input class="form-check-input" type="radio" name="roof-type"  id="Slate/Tile"
+                            value="Slate/Tile">
+                        <label class="form-check-label" for="Slate/Tile">Slate/Tile</label>
+                    </div>
+                    <div class="form-check ">
+                        <input class="form-check-input" type="radio" name="roof-type"  value="Asphalt Shingle">
+                        <label class="form-check-label" for="Shingle">Asphalt Shingle</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="roof-type"  id="wood" value="Wood">
+                        <label class="form-check-label" for="wood">Wood</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label for="Dwelltype" class="form-label">Dwelling Type</label>
+            <input type="text" class="form-control" id="Dwelltype" name="Dwelltype" required>
+            <small class="text-muted">(# of families)</small>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label for="construction-style" class="form-label">Construction Style</label>
+            <input type="text" class="form-control" id="construction-style" name="construction-style" required>
+        </div>
+        <div class="col-md-3  mt-4">
+            <label for="dwelling-usage" class="form-label">Dwelling Usage</label>
+            <input type="text" class="form-control" id="dwelling-usage" name="quote_request.dwelling_details.occupancy_of_the_property" required>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label for="apartments" class="form-label"># of Apartments</label>
+            <input type="text" class="form-control" id="apartments" name="apartments" required>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label for="tidal-water" class="form-label">Distance to Tidal Water (miles)</label>
+            <input type="text" class="form-control" id="tidal-water" name="tidal-water" required>
+        </div>
+
+        <div class="col-md-3 mt-4">
+            <label for="yr-built" class="form-label">Year Built</label>
+            <input type="text" class="form-control" id="yr-built" name="quote_request.dwelling_details.year_built" required>
+        </div>
+        <div class="col-md-3 mt-4" >
+            <label for="purchase-price" class="form-label">Purchase Price</label>
+            <input type="text" class="form-control" id="purchase-price" name="quote_request.dwelling_details.purchase_price" required>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label for="purchase-date" class="form-label">Purchase Date (mm/dd/yyyy)</label>
+            <input type="text" class="form-control" id="purchase-date" name="quote_request.dwelling_details.purchase_date" required>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label for="footage" class="form-label">Square Footage</label>
+            <input type="text" class="form-control" id="footage" name="quote_request.dwelling_details.area_sq_ft" required>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label for="stories" class="form-label"># of Stories</label>
+            <input type="text" class="form-control" id="stories" name="quote_request.dwelling_details.stories" required>
+        </div>
+        <div class="col-md-3 mt-4">
+            <div class="row">
+                <div class="col-md-2">
+                    <label class="form-label d-block">Heating Type</label>
+                </div>
+                <div class="col-md-10">
+                    <div class="form-check ">
+                        <input class="form-check-input" type="radio" name="heating-type" value="forced-air">
+                        <label class="form-check-label" for="forced-air">Gas Forced Air</label>
+                    </div>
+                    <div class="form-check ">
+                        <input class="form-check-input" type="radio" name="heating-type" id="electric air"
+                            value="Slate/Tile">
+                        <label class="form-check-label" for="electric air">Electric Forced Air</label>
+                    </div>
+                    <div class="form-check ">
+                        <input class="form-check-input" type="radio" name="heating-type" value="">
+                        <label class="form-check-label" for="baseboard">Electric Baseboard</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="heating-type" id="heat-pump" value="">
+                        <label class="form-check-label" for="heat-pump">Heat Pump</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="heating-type" id="air" value="">
+                        <label class="form-check-label" for="air">Air
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label class="form-label d-block">Secondary Heating Source</label>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="heating" id="heatingYes" value="yes">
+                <label class="form-check-label" for="heatingYes">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="heating" id="heatingNo" value="no">
+                <label class="form-check-label" for="heatingNo">No</label>
+            </div>
+        </div>
+        <div class="col-md-3 mt-4">
+            <label class="form-label d-block">Wood Burning Stove</label>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="stove" id="stoveYes" value="yes">
+                <label class="form-check-label" for="stoveYes">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="stove" id="stoveNo" value="no">
+                <label class="form-check-label" for="stoveNo">No</label>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-2">
+                        <label for="heating-update" class="form-label">Heating Update</label>
+                    </div>
+                    <div class="col-md-10">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="heat-update" class="form-label">% Heating Updated</label>
+                                <input type="text" class="form-control" id="heat-update" name="quote_request.dwelling_updates.heating.updated" required>
+                            </div>
+                            <div class="col-md-6">
+
+                                <label for="yr-heat" class="form-label">
+                                    Yr. Heating Updated</label>
+                                <input type="text" class="form-control" id="yr-heat" name="yr-heat" required>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-2">
+                        <label for="elec-update" class="form-label">
+                            Electrical Update</label>
+                    </div>
+                    <div class="col-md-10">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="elec-update" class="form-label">% Electrical Updated</label>
+                                <input type="text" class="form-control" id="elec-update" name="quote_request.dwelling_updates.electrical.updated" required>
+                            </div>
+                            <div class="col-md-6">
+
+                                <label for="yr-elec" class="form-label">
+                                    Yr.Electrical Updated</label>
+                                <input type="text" class="form-control" id="yr-elec" name="yr-elec" required>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-2">
+                        <label for="plumbing-update" class="form-label">
+Plumbing Update</label>
+                    </div>
+                    <div class="col-md-10">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="plumbing-update" class="form-label">% Plumbing Updated</label>
+                                <input type="text" class="form-control" id="plumbing-update" name="quote_request.dwelling_updates.plumbing.updated" required>
+                            </div>
+                            <div class="col-md-6">
+
+                                <label for="yr-heat" class="form-label">
+                                    Yr. Plumbing Updated</label>
+                                <input type="text" class="form-control" id="yr-plumbing" name="yr-plumbing" required>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-2">
+                        <label for="Roofing-update" class="form-label">
+                            Roofing Update</label>
+                    </div>
+                    <div class="col-md-10">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="roof-update" class="form-label">% Roofing Updated</label>
+                                <input type="text" class="form-control" id="roof-update" name="quote_request.dwelling_updates.roofing.updated"required>
+                            </div>
+                            <div class="col-md-6">
+
+                                <label for="yr-roof" class="form-label">
+                                    Yr.Roofing Updated</label>
+                                <input type="text" class="form-control" id="yr-roof" name="yr-roof" required>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

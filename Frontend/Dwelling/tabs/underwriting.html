@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwriting</title>
+</head>
+
+<body>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseConstruction" aria-expanded="true" aria-controls="collapseConstruction">
+                    Construction Information
+                </button>
+            </h2>
+            <div id="collapseConstruction" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formAddress" class="needs-validation" novalidate>
+                        <div class="row mt-4">
+                            <div class="col-md-3 mb-4">
+                                <label for="select" class="form-label">Is there a... (select all that apply)</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="basement">
+                                    <label class="form-check-label" for="basement">
+                                        Basement
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="fireplace">
+                                    <label class="form-check-label" for="fireplace">
+                                        Gas/Wood Fireplace
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="stove">
+                                    <label class="form-check-label" for="stove">
+                                        Wood/Pellet Stove
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="trampoline">
+                                    <label class="form-check-label" for="trampoline">
+                                        Trampoline
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="pool">
+                                    <label class="form-check-label" for="pool">
+                                        Swimming Pool
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-md-9 mb-4">
+                                <div class="row">
+                                    <div class="col-md-4 mb-4">
+                                        <label for="basement-type" class="form-label">If Basement, Type?</label>
+                                        <input type="text" class="form-control" name="basement-type" id="basement-type"
+                                            required>
+                                        <div class="invalid-feedback">Please enter Basement Type</div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="%finished" class="form-label">% Finished</label>
+                                        <input type="text" class="form-control" name="%finished" id="%finished"
+                                            required>
+
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="#baths" class="form-label"># Baths</label>
+                                        <input type="text" class="form-control" name="#baths" id="#baths" required>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="slide" class="form-label">If Pool, Slide?</label>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="slide" id="slideYes">
+                                            <label class="form-check-label" for="slideYes">
+                                                Yes
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="slide" id="slideNo">
+                                            <label class="form-check-label" for="slideNo">
+                                                No
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <label for="fenced" class="form-label">If Pool, Fenced?</label>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="fenced" id="fencedYes">
+                                            <label class="form-check-label" for="fencedYes">
+                                                Yes
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="fenced" id="fencedNo">
+                                            <label class="form-check-label" for="fencedNo">
+                                                No
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-3 mb-4">
+                                    <label for="isgarage" class="form-label">Is there a Garage?</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="isgarage" id="isgarageYes">
+                                        <label class="form-check-label" for="isgarageYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="isgarage" id="isgarageNo">
+                                        <label class="form-check-label" for="isgarageNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 mb-4">
+                                    <label for="garage-type" class="form-label">If Garage, Type?</label>
+                                    <input type="text" class="form-control" name="garage-type" id="garage-type"
+                                        required>
+                                    <div class="invalid-feedback">Please enter Garage Type?</div>
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="#cars" class="form-label">If Garage, # of Cars?</label>
+                                    <input type="text" class="form-control" name="#cars" id="#cars" required>
+
+                                </div>
+                                <div class="col-md-3 mb-4">
+                                    <label for="area" class="form-label">If Garage, Area (Sq.Ft.)?</label>
+                                    <input type="text" class="form-control" name="area" id="area" required>
+                                </div>
+                                <div class="col-md-3 mb-4">
+                                    <label for="isstructure" class="form-label">Outside Structures?</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="isstructure"
+                                            id="isstructureYes">
+                                        <label class="form-check-label" for="isstructureYes">
+                                            Yes
+                                        </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="isstructure"
+                                            id="isstructureNo">
+                                        <label class="form-check-label" for="isstructureNo">
+                                            No
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 mb-4">
+                                    <label for="structures-type" class="form-label">If Outside Structures, Type?</label>
+                                    <input type="text" class="form-control" name="structures-type" id="structures-type"
+                                        required>
+                                </div>
+                                <div class="col-md-3 mb-4">
+                                    <label for="structure-area" class="form-label">If Outside Structures, Area
+                                        (Sq.Ft)?</label>
+                                    <input type="text" class="form-control" name="structure-area" id="structure-area"
+                                        required>
+                                </div>
+                                <div class="col-md-3 mb-4">
+                                    <label for="specialty-property" class="form-label">Any Specialty Property?</label>
+                                    <input type="text" class="form-control" name="specialty-property"
+                                        id="specialty-property" required>
+                                </div>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseFinancials" aria-expanded="false" aria-controls="collapseFinancials">
+                    Financials/Loss Prevention
+                </button>
+            </h2>
+            <div id="collapseFinancials" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formFinancial" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="active-mortgages" class="form-label">How many active mortgages?</label>
+                                <input type="text" class="form-control" name="active-mortgages" id="active-mortgages"
+                                    required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="cosigner" class="form-label">Was there a cosigner?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="cosigner" id="cosignerYes">
+                                    <label class="form-check-label" for="cosignerYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="cosigner" id="cosignerNo">
+                                    <label class="form-check-label" for="cosignerNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="credit" class="form-label">Line of Credit?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="credit" id="creditYes">
+                                    <label class="form-check-label" for="creditYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="credit" id="creditNo">
+                                    <label class="form-check-label" for="creditNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3"></div>
+                            <div class="col-md-6 mb-4">
+                                <label for="credit" class="form-label">Loss Prevention (select all that apply)</label>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value=""
+                                                id="smoke-detector">
+                                            <label class="form-check-label" for="smoke-detector">
+                                                Smoke Detector
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="extinguisher">
+                                            <label class="form-check-label" for="extinguisher">
+                                                Fire Extinguisher
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="dead-bolt">
+                                            <label class="form-check-label" for="dead-bolt">
+                                                Dead Bolt
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="local-alarm">
+                                            <label class="form-check-label" for="local-alarm">
+                                                Local Alarm
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="theft">
+                                            <label class="form-check-label" for="theft">
+                                                Central Theft
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="central-fire">
+                                            <label class="form-check-label" for="central-fire">
+                                                Central Fire
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="sprinkler">
+                                            <label class="form-check-label" for="sprinkler">
+                                                Sprinkler
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="theft">
+                                            <label class="form-check-label" for="theft">
+                                                Other
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4"></div>
+                                <div class="col-md-6 mb-4">
+                                    <label for="if-other" class="form-label">If Other:</label>
+                                    <input type="text" class="form-control" name="if-other" id="if-other" required>
+                                </div>
+                                 <div class="col-md-6 mb-4"></div>
+
+                                <div class="col-md-4">
+                                    <label for="inspection" class="form-label">How often is the dwelling
+                                        inspected?</label>
+                                    <input type="text" class="form-control" name="inspection" id="inspection" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="insoection-include" class="form-label">What does the inspection include?
+                                        (select all that apply)</label>
+                                    <div class="row">
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="Interior">
+                                                <label class="form-check-label" for="Interior">
+                                                    Interior
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="Plumbing">
+                                                <label class="form-check-label" for="Plumbing">
+                                                    Plumbing
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="Heating">
+                                                <label class="form-check-label" for="Heating">
+                                                    Heating
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" value=""
+                                                    id="Electrical">
+                                                <label class="form-check-label" for="Electrical">
+                                                    Electrical
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="None">
+                                                <label class="form-check-label" for="None">
+                                                    None
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="Other">
+                                                <label class="form-check-label" for="Other">
+                                                    Other
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="other-desc" class="form-label">If Other, Description:</label>
+                                    <input type="text" class="form-control" name="other-desc" id="other-desc" required>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+                </form>
+            </div>
+    
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseUpdates" aria-expanded="false" aria-controls="collapseUpdates">
+                    Updates to Dwelling
+                </button>
+            </h2>
+            <div id="collapseUpdates" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="updatesform">
+                        <div class="row">
+                            <div class="col-md-3 mb-4">
+                                <label for="heatingUpdated" class="form-label">Heating Updated?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="heatingUpdated"
+                                        id="heatingUpdatedYes">
+                                    <label class="form-check-label" for="heatingUpdatedYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="heatingUpdated"
+                                        id="heatingUpdatedNo">
+                                    <label class="form-check-label" for="heatingUpdatedNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="heating-type" class="form-label">If updated heating, what type?</label>
+                                <input type="text" class="form-control" name="heating-type" id="heating-type" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="heating%" class="form-label">If updated heating, how much? (%)</label>
+                                <input type="text" class="form-control" name="heating%" id="heating%" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="heating-year" class="form-label">If updated heating, what year?</label>
+                                <input type="text" class="form-control" name="heating-year" id="heating-year" required>
+                            </div>
+
+                            <div class="col-md-3 mb-4">
+                                <label for="electricalUpdated" class="form-label">Electrical Updated?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="electricalUpdated"
+                                        id="electricalUpdatedYes">
+                                    <label class="form-check-label" for="electricalUpdatedYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="electricalUpdated"
+                                        id="electricalUpdatedNo">
+                                    <label class="form-check-label" for="electricalUpdatedNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="electrical-type" class="form-label">If updated electrical, what
+                                    type?</label>
+                                <input type="text" class="form-control" name="electrical-type" id="electrical-type"
+                                    required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="electrical%" class="form-label">If updated electrical, how much? (%)</label>
+                                <input type="text" class="form-control" name="electrical%" id="electrical%" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="electrical-year" class="form-label">If updated electrical, what
+                                    year?</label>
+                                <input type="text" class="form-control" name="electrical-year" id="electrical-year"
+                                    required>
+                            </div>
+
+                            <div class="col-md-3 mb-4">
+                                <label for="plumbingUpdated" class="form-label">Plumbing Updated?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="plumbingUpdated"
+                                        id="plumbingUpdatedYes">
+                                    <label class="form-check-label" for="plumbingUpdatedYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="plumbingUpdated"
+                                        id="plumbingUpdatedNo">
+                                    <label class="form-check-label" for="plumbingUpdatedNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="plumbing-type" class="form-label">If updated plumbing, what type?</label>
+                                <input type="text" class="form-control" name="plumbing-type" id="plumbing-type"
+                                    required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="plumbing%" class="form-label">If updated plumbing, how much? (%)</label>
+                                <input type="text" class="form-control" name="plumbing%" id="plumbing%" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="plumbing-year" class="form-label">If updated plumbing, what year?</label>
+                                <input type="text" class="form-control" name="plumbing-year" id="plumbing-year"
+                                    required>
+                            </div>
+
+                            <div class="col-md-3 mb-4">
+                                <label for="roofingUpdated" class="form-label">Roofing Updated?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="roofingUpdated"
+                                        id="roofingUpdatedYes">
+                                    <label class="form-check-label" for="roofingUpdatedYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="roofingUpdated"
+                                        id="roofingUpdatedNo">
+                                    <label class="form-check-label" for="roofingUpdatedNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="roofing-type" class="form-label">If updated roofing, what type?</label>
+                                <input type="text" class="form-control" name="roofing-type" id="roofing-type" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="roofing%" class="form-label">If updated roofing, how much? (%)</label>
+                                <input type="text" class="form-control" name="roofing%" id="roofing%" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <label for="roofing-year" class="form-label">If updated roofing, what year?</label>
+                                <input type="text" class="form-control" name="roofing-year" id="roofing-year" required>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item m-2 rounded">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseQuestions" aria-expanded="false" aria-controls="collapseQuestions">
+                    Additional Questions
+                </button>
+            </h2>
+            <div id="collapseQuestions" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <form id="formQuestions" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <label for="sale" class="form-label">Is the Dwelling Vacant or Up for Sale?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="sale" id="saleYes">
+                                    <label class="form-check-label" for="saleYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="sale" id="saleNo">
+                                    <label class="form-check-label" for="saleNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                               <label for="sale-reason" class="form-label">If yes, reason for Sale or Vacancy:</label>
+                                    <input type="text" class="form-control" name="sale-reason" id="sale-reason" required>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                               <label for="expected-time" class="form-label">If yes, Expected Length of Time</label>
+                                    <input type="text" class="form-control" name="expected-time" id="expected-time" required>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <label for="ownland" class="form-label">Does the applicant own any other property or land?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="ownland" id="ownlandYes">
+                                    <label class="form-check-label" for="ownlandYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="ownland" id="ownlandNo">
+                                    <label class="form-check-label" for="ownlandNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                              <div class="col-md-8 mb-2">
+                               <label for="liability-company" class="form-label">If yes, Liability Company:</label>
+                                    <input type="text" class="form-control" name="liability-company" id="liability-company" required>
+                            </div>
+                            <div class="col-md-4 mb-4"></div>
+                             <div class="col-md-8 mb-4">
+                               <label for="liability-company-address" class="form-label">If yes, Address of Liability Company:</label>
+                                    <input type="text" class="form-control" name="liability-company-address" id="liability-company-address" required>
+                            </div>
+                             <div class="col-md-3 mb-4">
+                                <label for="underConstruction" class="form-label">Is the Dwelling Under Construction?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="underConstruction" id="underConstructionYes">
+                                    <label class="form-check-label" for="underConstructionYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="underConstruction" id="underConstructionNo">
+                                    <label class="form-check-label" for="underConstructionNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                             <div class="col-md-3 mb-4">
+                                <label for="renterPolicy" class="form-label">Are tentants required to have a renter's policy?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="renterPolicy" id="renterPolicyYes">
+                                    <label class="form-check-label" for="renterPolicyYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="renterPolicy" id="renterPolicyNo">
+                                    <label class="form-check-label" for="renterPolicyNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                             <div class="col-md-3 mb-4">
+                                <label for="domesticEmp" class="form-label">Any Domestic Employees?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="domesticEmp" id="domesticEmpYes">
+                                    <label class="form-check-label" for="domesticEmpYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="domesticEmp" id="domesticEmpNo">
+                                    <label class="form-check-label" for="domesticEmpNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                               <label for="emp-type" class="form-label">If yes, Employee Type:</label>
+                                    <input type="text" class="form-control" name="emp-type" id="emp-type" required>
+                            </div>
+
+                                 <div class="col-md-4 mb-4">
+                                <label for="management" class="form-label">Property Management Company?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="management" id="managementYes">
+                                    <label class="form-check-label" for="managementYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="management" id="managementNo">
+                                    <label class="form-check-label" for="managementNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                              <div class="col-md-8 mb-2">
+                               <label for="management-company" class="form-label">If yes, Name of Management Company:</label>
+                                    <input type="text" class="form-control" name="management-company" id="management-company" required>
+                            </div>
+                            <div class="col-md-4 mb-2"></div>
+                             <div class="col-md-8 mb-4">
+                               <label for="management-company-address" class="form-label">If yes, Address of Management Company:</label>
+                                    <input type="text" class="form-control" name="management-company-address" id="management-company-address" required>
+                            </div>
+
+                             <div class="col-md-3 mb-4">
+                                <label for="roommates" class="form-label">Any Boarders or Roommates?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="roommates" id="roommatesYes">
+                                    <label class="form-check-label" for="roommatesYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="roommates" id="roommatesNo">
+                                    <label class="form-check-label" for="roommatesNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                             <div class="col-md-3 mb-4">
+                                <label for="creditRequired" class="form-label">Background/credit checks required?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="creditRequired" id="creditRequiredYes">
+                                    <label class="form-check-label" for="creditRequiredYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="creditRequired" id="creditRequiredNo">
+                                    <label class="form-check-label" for="creditRequiredNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                             <div class="col-md-3 mb-4">
+                                <label for="depositRequired" class="form-label">Signed leases/security deposits required?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="depositRequired" id="depositRequiredYes">
+                                    <label class="form-check-label" for="depositRequiredYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="depositRequired" id="depositRequiredNo">
+                                    <label class="form-check-label" for="depositRequiredNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                             <div class="col-md-3 mb-4">
+                                <label for="maintainanceIssue" class="form-label">Any condition or maintenance issues?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="maintainanceIssue" id="maintainanceIssueYes">
+                                    <label class="form-check-label" for="maintainanceIssueYes">
+                                        Yes
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="maintainanceIssue" id="maintainanceIssueNo">
+                                    <label class="form-check-label" for="maintainanceIssueNo">
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                               <label for="type" class="form-label">If yes, Type:</label>
+                                    <input type="text" class="form-control" name="type" id="type" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                               <label for="checks" class="form-label">If No, what checks are used?</label>
+                                    <input type="text" class="form-control" name="checks" id="checks" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                               <label for="lease" class="form-label">If Yes, Lease Term Length:</label>
+                                    <input type="text" class="form-control" name="lease" id="lease" required>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                               <label for="damage" class="form-label">If Yes, Damage:</label>
+                                    <input type="text" class="form-control" name="damage" id="damage" required>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
